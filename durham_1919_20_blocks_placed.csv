@@ -1,10 +1,11 @@
 ﻿block,street,from,to,residence_lines,residence_marked_colored,share_marked_colored,colored_homeowners,unmarked_homeowners,business_lines,business_marked_colored,vacant_lines,map_status,map_note,lat_1,lon_1,lat_2,lon_2
-ALSTON AVENUE N | start to Angler ay,ALSTON AVENUE N,start,Angler ay,16,0,0.0,0,0,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.990412,-78.886215,35.991876,-78.886071
-ALSTON AVENUE N | Angler ay to Ramseur,ALSTON AVENUE N,Angler ay,Ramseur,15,0,0.0,0,0,0,0,3,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988405,-78.887326,35.988925,-78.887042
-ALSTON AVENUE N | Pettlgrew to Glenn,ALSTON AVENUE N,Pettlgrew,Glenn,8,0,0.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988405,-78.887326,35.988925,-78.887042
-ALSTON AVENUE N | Glenn to Cole,ALSTON AVENUE N,Glenn,Cole,7,0,0.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
-ALSTON AVENUE N | Cole to Llnwood,ALSTON AVENUE N,Cole,Llnwood,23,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.990412,-78.886215,35.991876,-78.886071
-ALSTON AVENUE N | Llnwood to end,ALSTON AVENUE N,Llnwood,end,13,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99274,-78.886028,35.993523,-78.885995
+ALSTON AVENUE N | start to end,ALSTON AVENUE N,start,end,7,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.990412,-78.886215,35.991876,-78.886071
+ALSTON AVENUE S | start to Angler ay,ALSTON AVENUE S,start,Angler ay,9,0,0.0,0,0,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.981027,-78.891022,35.980938,-78.891067
+ALSTON AVENUE S | Angler ay to Ramseur,ALSTON AVENUE S,Angler ay,Ramseur,15,0,0.0,0,0,0,0,3,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.986072,-78.888541,35.984282,-78.889397
+ALSTON AVENUE S | Pettlgrew to Glenn,ALSTON AVENUE S,Pettlgrew,Glenn,8,0,0.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.983925,-78.889569,35.983242,-78.889909
+ALSTON AVENUE S | Glenn to Cole,ALSTON AVENUE S,Glenn,Cole,7,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.983925,-78.889569,35.983242,-78.889909
+ALSTON AVENUE S | Cole to Llnwood,ALSTON AVENUE S,Cole,Llnwood,23,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.981027,-78.891022,35.980938,-78.891067
+ALSTON AVENUE S | Llnwood to end,ALSTON AVENUE S,Llnwood,end,13,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.979414,-78.891812,35.978469,-78.892214
 ANGIER AVENUK | start to Short al,ANGIER AVENUK,start,Short al,4,0,0.0,0,0,4,0,0,not placed,street name not found today,,,,
 ANGIER AVENUK | Short al to Lyon,ANGIER AVENUK,Short al,Lyon,7,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
 ANGIER AVENUK | Lyon to Stokes,ANGIER AVENUK,Lyon,Stokes,23,1,0.043,0,0,0,0,0,not placed,street name not found today,,,,
@@ -52,10 +53,10 @@ CAKR AIJI ET | start to Proctor,CAKR AIJI ET,start,Proctor,11,11,1.0,0,0,0,0,0,n
 CAKR AIJI ET | Proctor to Cobb,CAKR AIJI ET,Proctor,Cobb,11,11,1.0,0,0,0,0,0,not placed,street name not found today,,,,
 CAKR AIJI ET | Cobb to end,CAKR AIJI ET,Cobb,end,8,8,1.0,0,0,0,0,0,not placed,street name not found today,,,,
 GATES AI/LEY | start to end,GATES AI/LEY,start,end,6,6,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-CHAPEL HILL. E | start to JIarket,CHAPEL HILL. E,start,JIarket,5,1,0.2,0,0,8,0,3,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996947,-78.901691,35.996947,-78.90134
-CHAPEL HILL. E | JIarket to Foster,CHAPEL HILL. E,JIarket,Foster,2,0,0.0,0,0,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996967,-78.903883,35.996951,-78.902026
-CHAPEL HILL. E | Foster to Mangum,CHAPEL HILL. E,Foster,Mangum,7,2,0.286,0,0,4,1,1,block drawn,,35.996948,-78.901686,35.996952,-78.899018
-CHAPEL HILL. E | Mangum to end,CHAPEL HILL. E,Mangum,end,4,0,0.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996947,-78.901691,35.996947,-78.90134
+CHAPEL HILL E | start to JIarket,CHAPEL HILL E,start,JIarket,5,1,0.2,0,0,8,0,3,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996947,-78.901691,35.996947,-78.90134
+CHAPEL HILL E | JIarket to Foster,CHAPEL HILL E,JIarket,Foster,2,0,0.0,0,0,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996967,-78.903883,35.996951,-78.902026
+CHAPEL HILL E | Foster to Mangum,CHAPEL HILL E,Foster,Mangum,7,2,0.286,0,0,4,1,1,block drawn,,35.996948,-78.901686,35.996952,-78.899018
+CHAPEL HILL E | Mangum to end,CHAPEL HILL E,Mangum,end,4,0,0.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996947,-78.901691,35.996947,-78.90134
 CHAPEII HUIL W | start to Peabody,CHAPEII HUIL W,start,Peabody,1,0,0.0,0,0,4,0,3,not placed,street name not found today,,,,
 CHAPEII HUIL W | Pettigrew to WiUard,CHAPEII HUIL W,Pettigrew,WiUard,4,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
 CHAPEII HUIL W | WiUard to Duke,CHAPEII HUIL W,WiUard,Duke,3,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
@@ -109,15 +110,15 @@ DIL/IUVRD S | start to Ramseur I,DIL/IUVRD S,start,Ramseur I,1,0,0.0,0,0,0,0,0,n
 DIL/IUVRD S | Ramseur I to Pettlgrew,DIL/IUVRD S,Ramseur I,Pettlgrew,1,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
 DIL/IUVRD S | Pettlgrew to end,DIL/IUVRD S,Pettlgrew,end,27,25,0.926,0,0,1,1,2,not placed,street name not found today,,,,
 DOUGLASS | start to end,DOUGLASS,start,end,3,3,1.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
-DO WD | start to Roxboro,DO WD,start,Roxboro,6,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000398,-78.895296,36.000316,-78.893883
-DO WD | Roxboro to Lynchburg,DO WD,Roxboro,Lynchburg,13,9,0.692,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000316,-78.893883,36.00034,-78.89215
-DO WD | Lynchburg to Gurley,DO WD,Lynchburg,Gurley,4,4,1.0,0,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000345,-78.89171,36.00034,-78.89215
-DO WD | Gurley to Elizabeth,DO WD,Gurley,Elizabeth,12,12,1.0,0,0,0,0,0,block drawn,,36.000343,-78.89193,36.000356,-78.89047
-DO WD | Elizabeth to Tucker,DO WD,Elizabeth,Tucker,9,9,1.0,0,0,0,0,1,block drawn,,36.000356,-78.89047,36.000373,-78.889417
-DO WD | Tucker to Hazel,DO WD,Tucker,Hazel,2,2,1.0,0,0,0,0,0,block drawn,,36.000373,-78.889417,36.000384,-78.888954
-DO WD | Hazel to Hanover,DO WD,Hazel,Hanover,4,4,1.0,0,0,0,0,0,block drawn,,36.000384,-78.888954,36.000387,-78.886789
-DO WD | Hanover to Gift ar,DO WD,Hanover,Gift ar,1,1,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.00039,-78.88779,36.000387,-78.886788
-DO WD | Gift ar to end,DO WD,Gift ar,end,1,1,1.0,0,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000387,-78.886788,36.000386,-78.885786
+DOWD | start to Roxboro,DOWD,start,Roxboro,6,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000398,-78.895296,36.000316,-78.893883
+DOWD | Roxboro to Lynchburg,DOWD,Roxboro,Lynchburg,13,9,0.692,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000316,-78.893883,36.00034,-78.89215
+DOWD | Lynchburg to Gurley,DOWD,Lynchburg,Gurley,4,4,1.0,0,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000345,-78.89171,36.00034,-78.89215
+DOWD | Gurley to Elizabeth,DOWD,Gurley,Elizabeth,12,12,1.0,0,0,0,0,0,block drawn,,36.000343,-78.89193,36.000356,-78.89047
+DOWD | Elizabeth to Tucker,DOWD,Elizabeth,Tucker,9,9,1.0,0,0,0,0,1,block drawn,,36.000356,-78.89047,36.000373,-78.889417
+DOWD | Tucker to Hazel,DOWD,Tucker,Hazel,2,2,1.0,0,0,0,0,0,block drawn,,36.000373,-78.889417,36.000384,-78.888954
+DOWD | Hazel to Hanover,DOWD,Hazel,Hanover,4,4,1.0,0,0,0,0,0,block drawn,,36.000384,-78.888954,36.000387,-78.886789
+DOWD | Hanover to Gift ar,DOWD,Hanover,Gift ar,1,1,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.00039,-78.88779,36.000387,-78.886788
+DOWD | Gift ar to end,DOWD,Gift ar,end,1,1,1.0,0,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000387,-78.886788,36.000386,-78.885786
 DUKE N | start to Ijamond,DUKE N,start,Ijamond,2,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.00115,-78.907113,36.0024,-78.906338
 DUKE N | Ijamond to Minerva,DUKE N,Ijamond,Minerva,1,0,0.0,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.0024,-78.906338,36.004449,-78.905657
 DUKE N | Monmouth to Dacian,DUKE N,Monmouth,Dacian,5,0,0.0,0,0,0,0,0,block drawn,,36.006629,-78.905633,36.007668,-78.905629

@@ -1640,21 +1640,21 @@ PIEDMONT AV W | start to South,PIEDMONT AV W,start,South,4,4,1.0,2,0,0,0,0,block
 PIEDMONT AV W | South to Fargo,PIEDMONT AV W,South,Fargo,6,6,1.0,6,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984396,-78.906065,35.984486,-78.907328
 PIEDMONT AV W | Fargo to Carrlngton,PIEDMONT AV W,Fargo,Carrlngton,2,2,1.0,1,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984396,-78.906065,35.984486,-78.907328
 PIKE | start to Norwood av,PIKE,start,Norwood av,6,0,0.0,0,4,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.990207,-78.929801,35.990258,-78.93184
-PIKE | Norwood av to Popular,PIKE,Norwood av,Popular,1,1,1.0,0,0,4,1,0,one corner only,other cross street not found meeting it today,35.990258,-78.93184,,
-PIKE | Popular to Adams ct,PIKE,Popular,Adams ct,5,5,1.0,0,0,2,1,0,not placed,neither cross street found meeting it today,,,,
-PIKE | Adams ct to Adams al,PIKE,Adams ct,Adams al,1,1,1.0,1,0,0,0,0,not placed,neither cross street found meeting it today,,,,
-PIKE | Adams al to E Proctor,PIKE,Adams al,E Proctor,11,11,1.0,3,0,3,1,0,not placed,neither cross street found meeting it today,,,,
-PIKE | E Proctor to E Cobb,PIKE,E Proctor,E Cobb,21,21,1.0,1,0,7,7,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.990207,-78.929801,35.990258,-78.93184
-PIKE | Picket to Moore,PIKE,Picket,Moore,11,11,1.0,4,0,5,5,0,not placed,neither cross street found meeting it today,,,,
-PIKE | Moore to E Chestnut,PIKE,Moore,E Chestnut,13,13,1.0,6,0,1,1,0,not placed,neither cross street found meeting it today,,,,
-PIKE | Gould to Mempliis,PIKE,Gould,Mempliis,10,10,1.0,7,0,1,1,0,not placed,neither cross street found meeting it today,,,,
-PIKE | Mempliis to Beamon,PIKE,Mempliis,Beamon,8,8,1.0,2,0,1,1,0,not placed,neither cross street found meeting it today,,,,
-PIKE | Beamon to Piedmont av,PIKE,Beamon,Piedmont av,6,6,1.0,1,0,3,3,0,not placed,neither cross street found meeting it today,,,,
-PIKE | Piedmont av to E Enterprise,PIKE,Piedmont av,E Enterprise,4,4,1.0,1,0,1,1,0,not placed,neither cross street found meeting it today,,,,
-PIKE | E Enterprise to E Umstead,PIKE,E Enterprise,E Umstead,7,7,1.0,2,0,9,9,0,not placed,neither cross street found meeting it today,,,,
-PIKE | E Umstead to Dunstan,PIKE,E Umstead,Dunstan,21,20,0.952,8,1,5,4,0,not placed,neither cross street found meeting it today,,,,
-PIKE | Bond to Mollne,PIKE,Bond,Mollne,6,6,1.0,2,0,1,1,1,not placed,neither cross street found meeting it today,,,,
-PIKE | Mollne to Bern,PIKE,Mollne,Bern,4,4,1.0,3,0,0,0,0,not placed,neither cross street found meeting it today,,,,
+PINE | start to Popular,PINE,start,Popular,1,1,1.0,0,0,4,1,0,not placed,street name not found today,,,,
+PINE | Popular to Adams ct,PINE,Popular,Adams ct,5,5,1.0,0,0,2,1,0,not placed,street name not found today,,,,
+PINE | Adams ct to Adams al,PINE,Adams ct,Adams al,1,1,1.0,1,0,0,0,0,not placed,street name not found today,,,,
+PINE | Adams al to E Proctor,PINE,Adams al,E Proctor,11,11,1.0,3,0,3,1,0,not placed,street name not found today,,,,
+PINE | E Proctor to E Cobb,PINE,E Proctor,E Cobb,21,21,1.0,1,0,7,7,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.964966,-78.920025,35.964292,-78.920962
+PINE | Picket to Moore,PINE,Picket,Moore,11,11,1.0,4,0,5,5,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.986583,-78.902689,35.985127,-78.902711
+PINE | Moore to E Chestnut,PINE,Moore,E Chestnut,13,13,1.0,6,0,1,1,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.98739,-78.902649,35.986583,-78.902689
+PINE | Gould to Mempliis,PINE,Gould,Mempliis,10,10,1.0,7,0,1,1,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.986583,-78.902689,35.985127,-78.902711
+PINE | Mempliis to Beamon,PINE,Mempliis,Beamon,8,8,1.0,2,0,1,1,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.988107,-78.902351,35.98739,-78.902649
+PINE | Beamon to Piedmont av,PINE,Beamon,Piedmont av,6,6,1.0,1,0,3,3,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.984781,-78.902757,35.984268,-78.902826
+PINE | Piedmont av to E Enterprise,PINE,Piedmont av,E Enterprise,4,4,1.0,1,0,1,1,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.984268,-78.902826,35.9836,-78.902905
+PINE | E Enterprise to E Umstead,PINE,E Enterprise,E Umstead,7,7,1.0,2,0,9,9,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.982677,-78.903179,35.9836,-78.902905
+PINE | E Umstead to Dunstan,PINE,E Umstead,Dunstan,21,20,0.952,8,1,5,4,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.988107,-78.902351,35.98739,-78.902649
+PINE | Bond to Mollne,PINE,Bond,Mollne,6,6,1.0,2,0,1,1,1,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.980186,-78.905209,35.979635,-78.90567
+PINE | Mollne to Bern,PINE,Mollne,Bern,4,4,1.0,3,0,0,0,0,block drawn (renamed street),"Pine St (now S. Roxboro St, south of Pettigrew)",35.979635,-78.90567,35.978513,-78.90656
 PINE CREST ROAD | start to Hwy 751,PINE CREST ROAD,start,Hwy 751,28,0,0.0,0,27,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.979367,-78.935428,35.979933,-78.936798
 PINE CREST ROAD | Hwy 751 to end,PINE CREST ROAD,Hwy 751,end,4,0,0.0,0,4,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.979933,-78.936798,35.984574,-78.941706
 PIPER | start to Emily,PIPER,start,Emily,1,0,0.0,0,1,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.036478,-78.885782,36.036146,-78.882488
@@ -1669,12 +1669,12 @@ PLUM S | Vale to SALRy,PLUM S,Vale,SALRy,8,8,1.0,3,0,0,0,0,block drawn (address 
 PLUM S | E Pettigrew to Glenn,PLUM S,E Pettigrew,Glenn,4,4,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.981513,-78.88382,35.980589,-78.884456
 PLUM S | Glenn to Bowen,PLUM S,Glenn,Bowen,6,4,0.667,1,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.981513,-78.88382,35.980589,-78.884456
 PLUM S | Bowen to end,PLUM S,Bowen,end,5,0,0.0,0,5,0,0,1,not placed,neither cross street found meeting it today,,,,
-POPLAR | start to Pine,POPLAR,start,Pine,5,5,1.0,1,0,0,0,0,block drawn (historic Hayti trace),"Poplar St (erased in Hayti) — 1936-37 Directory: 'East from south end of Cora to 306 Ramsey, 1 south of E Pettigrew'",35.9911,-78.9008,35.990846,-78.90032
-POPLAR | Pine to Ramsey,POPLAR,Pine,Ramsey,20,16,0.8,1,0,5,5,0,block drawn (historic Hayti trace),"Poplar St (erased in Hayti) — 1936-37 Directory: 'East from south end of Cora to 306 Ramsey, 1 south of E Pettigrew'",35.990846,-78.90032,35.990592,-78.89984
-POPLAR | Ramsey to Thaxton av,POPLAR,Ramsey,Thaxton av,5,4,0.8,0,0,1,1,0,block drawn (historic Hayti trace),"Poplar St (erased in Hayti) — 1936-37 Directory: 'East from south end of Cora to 306 Ramsey, 1 south of E Pettigrew'",35.990592,-78.89984,35.990338,-78.89936
-POPLAR | Thaxton av to Caswell pi,POPLAR,Thaxton av,Caswell pi,1,1,1.0,0,0,0,0,0,block drawn (historic Hayti trace),"Poplar St (erased in Hayti) — 1936-37 Directory: 'East from south end of Cora to 306 Ramsey, 1 south of E Pettigrew'",35.990338,-78.89936,35.990088,-78.898876
-POPLAR | Caswell pi to Page,POPLAR,Caswell pi,Page,5,5,1.0,1,0,0,0,1,block drawn (historic Hayti trace),"Poplar St (erased in Hayti) — 1936-37 Directory: 'East from south end of Cora to 306 Ramsey, 1 south of E Pettigrew'",35.990088,-78.898876,35.989844,-78.898388
-POPLAR | Page to Faber,POPLAR,Page,Faber,9,9,1.0,3,0,0,0,0,block drawn (historic Hayti trace),"Poplar St (erased in Hayti) — 1936-37 Directory: 'East from south end of Cora to 306 Ramsey, 1 south of E Pettigrew'",35.989844,-78.898388,35.9896,-78.8979
+POPLAR | start to Pine,POPLAR,start,Pine,5,5,1.0,1,0,0,0,0,block drawn (historic Hayti trace),"Poplar St (erased in Hayti) — 1936-37 Directory: 'East from south end of Cora to 306 Ramsey, 1 south of E Pettigrew'",35.9911,-78.9008,35.990338,-78.89936
+POPLAR | Pine to Ramsey,POPLAR,Pine,Ramsey,20,16,0.8,1,0,5,5,0,block drawn (historic Hayti trace),"Poplar St (erased in Hayti) — 1936-37 Directory: 'East from south end of Cora to 306 Ramsey, 1 south of E Pettigrew'",35.990338,-78.89936,35.9896,-78.8979
+POWE | start to Thaxton av,POWE,start,Thaxton av,5,4,0.8,0,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.001448,-78.920446,36.000501,-78.921173
+POWE | Thaxton av to Caswell pi,POWE,Thaxton av,Caswell pi,1,1,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.002406,-78.91971,36.001448,-78.920446
+POWE | Caswell pi to Page,POWE,Caswell pi,Page,5,5,1.0,1,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.004559,-78.918212,36.003462,-78.918955
+POWE | Page to Faber,POWE,Page,Faber,9,9,1.0,3,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.001448,-78.920446,36.000501,-78.921173
 PRATT | start to Merrick,PRATT,start,Merrick,14,11,0.786,5,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.010579,-78.934936,36.010648,-78.935998
 PRATT | Merrick to Lincoln,PRATT,Merrick,Lincoln,23,21,0.913,16,1,1,1,0,not placed,neither cross street found meeting it today,,,,
 PRIMITIVE | Gurley to N Elizabeth,PRIMITIVE,Gurley,N Elizabeth,4,0,0.0,0,4,0,0,0,block drawn,,35.996716,-78.892049,35.996557,-78.890724

@@ -374,12 +374,11 @@ DOUGLAS | start to end,DOUGLAS,start,end,10,10,1.0,0,0,0,0,1,block drawn (addres
 DOVER | start to Jackson,DOVER,start,Jackson,3,3,1.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
 DOVER | Jackson to Jackson,DOVER,Jackson,Jackson,2,2,1.0,0,0,1,1,1,not placed,neither cross street found meeting it today,,,,
 DOVER | Jackson to end,DOVER,Jackson,end,3,3,1.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
-DO WD | start to Roxboro,DO WD,start,Roxboro,6,0,0.0,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000398,-78.895296,36.000316,-78.893883
-DO WD | Roxboro to Lynchburg,DO WD,Roxboro,Lynchburg,19,19,1.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000316,-78.893883,36.00034,-78.89215
-DO WD | Lynchburg to Gurley,DO WD,Lynchburg,Gurley,5,5,1.0,0,0,2,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000345,-78.89171,36.00034,-78.89215
-DO WD | Gurley to Elizabeth,DO WD,Gurley,Elizabeth,12,12,1.0,0,0,5,4,0,block drawn,,36.000343,-78.89193,36.000356,-78.89047
-DO WD | Elizabeth to end,DO WD,Elizabeth,end,7,6,0.857,0,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000345,-78.89171,36.000356,-78.89047
-DOWD | start to Hazel,DOWD,start,Hazel,4,4,1.0,0,0,0,0,2,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000356,-78.89047,36.000373,-78.889455
+DOWD | start to Roxboro,DOWD,start,Roxboro,6,0,0.0,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000398,-78.895296,36.000316,-78.893883
+DOWD | Roxboro to Lynchburg,DOWD,Roxboro,Lynchburg,19,19,1.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000316,-78.893883,36.00034,-78.89215
+DOWD | Lynchburg to Gurley,DOWD,Lynchburg,Gurley,5,5,1.0,0,0,2,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000345,-78.89171,36.00034,-78.89215
+DOWD | Gurley to Elizabeth,DOWD,Gurley,Elizabeth,12,12,1.0,0,0,5,4,0,block drawn,,36.000343,-78.89193,36.000356,-78.89047
+DOWD | Elizabeth to Hazel,DOWD,Elizabeth,Hazel,11,10,0.909,0,0,1,1,2,block drawn,,36.000356,-78.89047,36.000384,-78.888954
 DOWD | Hazel to Geerwood av,DOWD,Hazel,Geerwood av,8,8,1.0,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000386,-78.88879,36.00039,-78.88779
 DOWD | Geerwood av to Hanover,DOWD,Geerwood av,Hanover,7,7,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.00039,-78.88779,36.000387,-78.886788
 DOWD | Hanover to Alston av,DOWD,Hanover,Alston av,7,7,1.0,0,0,0,0,0,block drawn,,36.000387,-78.886789,36.000386,-78.885786
@@ -541,18 +540,17 @@ GIN | Seeman to Lynch,GIN,Seeman,Lynch,5,0,0.0,0,0,0,0,0,not placed,neither cros
 GIN | Lynch to Markham av,GIN,Lynch,Markham av,5,0,0.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
 GIN | Markham av to Green,GIN,Markham av,Green,1,0,0.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
 GIN | Green to end,GIN,Green,end,1,0,0.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
-GLEYX | start to Whit ted,GLEYX,start,Whit ted,6,6,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-GLEYX | Whit ted to Husband al,GLEYX,Whit ted,Husband al,9,9,1.0,0,0,1,1,0,not placed,street name not found today,,,,
-GLEYX | Husband al to Lyon,GLEYX,Husband al,Lyon,11,11,1.0,0,0,0,0,1,not placed,street name not found today,,,,
-GLEYX | Lyon to Grant,GLEYX,Lyon,Grant,8,8,1.0,0,0,1,1,0,not placed,street name not found today,,,,
-GLEYX | Grant to Colfax,GLEYX,Grant,Colfax,10,10,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-GLEYX | Colfax to Murphy,GLEYX,Colfax,Murphy,3,0,0.0,0,0,1,0,1,not placed,street name not found today,,,,
-GLEYX | Murphy to Alston av,GLEYX,Murphy,Alston av,14,0,0.0,0,0,1,0,1,not placed,street name not found today,,,,
-GLEYX | Alston av to Smith,GLEYX,Alston av,Smith,2,0,0.0,0,0,0,0,2,not placed,street name not found today,,,,
-GLEYX | Smith to end,GLEYX,Smith,end,1,1,1.0,0,0,1,1,1,not placed,street name not found today,,,,
-GLENN | start to Bailey,GLENN,start,Bailey,7,7,1.0,0,0,2,1,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.9849,-78.89801,35.984785,-78.895828
-GLENN | Bailey to Miller,GLENN,Bailey,Miller,3,3,1.0,0,0,1,1,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984785,-78.895828,35.984578,-78.89366
-GLENN | Miller to end,GLENN,Miller,end,7,5,0.714,0,0,0,0,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984578,-78.89366,35.9843,-78.8915
+GLENN | start to Whit ted,GLENN,start,Whit ted,6,6,1.0,0,0,0,0,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.9849,-78.89801,35.984864,-78.897415
+GLENN | Whit ted to Husband al,GLENN,Whit ted,Husband al,9,9,1.0,0,0,1,1,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984864,-78.897415,35.984829,-78.896821
+GLENN | Husband al to Lyon,GLENN,Husband al,Lyon,11,11,1.0,0,0,0,0,1,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984829,-78.896821,35.984801,-78.896225
+GLENN | Lyon to Grant,GLENN,Lyon,Grant,8,8,1.0,0,0,1,1,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984801,-78.896225,35.984776,-78.89563
+GLENN | Grant to Colfax,GLENN,Grant,Colfax,10,10,1.0,0,0,0,0,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984776,-78.89563,35.984751,-78.895034
+GLENN | Colfax to Murphy,GLENN,Colfax,Murphy,3,0,0.0,0,0,1,0,1,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984751,-78.895034,35.984679,-78.894445
+GLENN | Murphy to Alston av,GLENN,Murphy,Alston av,14,0,0.0,0,0,1,0,1,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984679,-78.894445,35.984603,-78.893856
+GLENN | Alston av to Smith,GLENN,Alston av,Smith,2,0,0.0,0,0,0,0,2,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984603,-78.893856,35.984527,-78.893267
+GLENN | Smith to Bailey,GLENN,Smith,Bailey,8,8,1.0,0,0,3,2,1,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984527,-78.893267,35.984451,-78.892678
+GLENN | Bailey to Miller,GLENN,Bailey,Miller,3,3,1.0,0,0,1,1,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984451,-78.892678,35.984376,-78.892089
+GLENN | Miller to end,GLENN,Miller,end,7,5,0.714,0,0,0,0,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.984376,-78.892089,35.9843,-78.8915
 GLENN ALLEY | start to end,GLENN ALLEY,start,end,1,0,0.0,0,0,0,0,0,block drawn (historic Hayti trace),Glenn St (severed/erased in Hayti) — 1950 Sanborn (LOC/OldInsuranceMaps) & 1936-37 Directory: east from 901 Fayetteville across Whitted toward S Alston Ave,35.9849,-78.89801,35.9843,-78.8915
 GLORIA AVENUE | start to end,GLORIA AVENUE,start,end,26,0,0.0,0,0,3,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.003423,-78.908279,36.003438,-78.911167
 GOLEY MAIN S | start to Angier av,GOLEY MAIN S,start,Angier av,1,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
@@ -1001,41 +999,41 @@ PEARL | start to end,PEARL,start,end,9,0,0.0,0,0,0,0,0,block drawn (address rang
 PEARSON TOWN | start to end,PEARSON TOWN,start,end,11,6,0.545,0,0,1,0,2,not placed,street name not found today,,,,
 PERKY | start to 8th,PERKY,start,8th,1,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
 PERKY | 8th to end,PERKY,8th,end,2,0,0.0,0,0,3,0,2,not placed,street name not found today,,,,
-PETTIGREW K | Pine to THllard,PETTIGREW K,Pine,THllard,1,0,0.0,0,0,3,2,0,not placed,street name not found today,,,,
-PETTIGREW K | THllard to Branch al,PETTIGREW K,THllard,Branch al,2,1,0.5,0,0,7,6,1,not placed,street name not found today,,,,
-PETTIGREW K | Branch al to Henry al,PETTIGREW K,Branch al,Henry al,4,3,0.75,0,0,8,4,3,not placed,street name not found today,,,,
-PETTIGREW K | Henry al to 544 Cozart av,PETTIGREW K,Henry al,544 Cozart av,3,3,1.0,0,0,8,6,0,not placed,street name not found today,,,,
-PETTIGREW K | 544 Cozart av to Fayotteviiic,PETTIGREW K,544 Cozart av,Fayotteviiic,0,0,,0,0,1,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Fayotteviiic to Elm,PETTIGREW K,Fayotteviiic,Elm,14,13,0.929,0,0,0,0,1,not placed,street name not found today,,,,
-PETTIGREW K | Elm to Coleman al,PETTIGREW K,Elm,Coleman al,3,3,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Coleman al to 902 Grant,PETTIGREW K,Coleman al,902 Grant,13,13,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | 902 Grant to Colfax,PETTIGREW K,902 Grant,Colfax,1,1,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Colfax to 1104 Wilson J Murphy Marion,PETTIGREW K,Colfax,1104 Wilson J Murphy Marion,1,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | 1104 Wilson J Murphy Marion to Alston av,PETTIGREW K,1104 Wilson J Murphy Marion,Alston av,1,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Alston av to Amber,PETTIGREW K,Alston av,Amber,11,8,0.727,0,0,1,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Amber to Bemice,PETTIGREW K,Amber,Bemice,20,17,0.85,0,0,1,1,1,not placed,street name not found today,,,,
-PETTIGREW K | Bemice to Bacon,PETTIGREW K,Bemice,Bacon,4,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Bacon to Barbee,PETTIGREW K,Bacon,Barbee,7,0,0.0,0,0,1,0,1,not placed,street name not found today,,,,
-PETTIGREW K | Barbee to Scoffffins,PETTIGREW K,Barbee,Scoffffins,4,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Scoffffins to Carr,PETTIGREW K,Scoffffins,Carr,18,13,0.722,0,0,3,2,0,not placed,street name not found today,,,,
-PETTIGREW K | Carr to Asihton pi,PETTIGREW K,Carr,Asihton pi,4,0,0.0,0,0,1,0,1,not placed,street name not found today,,,,
-PETTIGREW K | Asihton pi to Chapel Hill,PETTIGREW K,Asihton pi,Chapel Hill,3,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Gregson to Wilkerson av,PETTIGREW K,Gregson,Wilkerson av,1,0,0.0,0,0,1,0,1,not placed,street name not found today,,,,
-PETTIGREW K | Wilkerson av to Milton av,PETTIGREW K,Wilkerson av,Milton av,4,0,0.0,0,0,1,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Milton av to Gattis,PETTIGREW K,Milton av,Gattis,0,0,,0,0,1,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Gattis to Powo,PETTIGREW K,Gattis,Powo,7,5,0.714,0,0,3,3,2,not placed,street name not found today,,,,
-PETTIGREW K | Powo to Erwin,PETTIGREW K,Powo,Erwin,6,0,0.0,0,0,1,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Oregon to Chase,PETTIGREW K,Oregon,Chase,2,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Chase to 14ih,PETTIGREW K,Chase,14ih,7,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | 14ih to Anderson,PETTIGREW K,14ih,Anderson,3,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Anderson to Alba,PETTIGREW K,Anderson,Alba,7,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Alba to Elder,PETTIGREW K,Alba,Elder,2,0,0.0,0,0,1,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Elder to Pratt,PETTIGREW K,Elder,Pratt,4,0,0.0,0,0,0,0,1,not placed,street name not found today,,,,
-PETTIGREW K | Lyon's al to Neal,PETTIGREW K,Lyon's al,Neal,2,2,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Neal to Itingling,PETTIGREW K,Neal,Itingling,3,3,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Itingling to Barmim,PETTIGREW K,Itingling,Barmim,1,1,1.0,0,0,0,0,0,not placed,street name not found today,,,,
-PETTIGREW K | Barmim to Crest,PETTIGREW K,Barmim,Crest,1,1,1.0,0,0,2,2,1,not placed,street name not found today,,,,
-PETTIGREW K | Crest to end,PETTIGREW K,Crest,end,6,5,0.833,0,0,2,1,0,not placed,street name not found today,,,,
+PETTIGREW E | Pine to THllard,PETTIGREW E,Pine,THllard,1,0,0.0,0,0,3,2,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99081,-78.897278,35.992974,-78.899062
+PETTIGREW E | THllard to Branch al,PETTIGREW E,THllard,Branch al,2,1,0.5,0,0,7,6,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99081,-78.897278,35.992974,-78.899062
+PETTIGREW E | Branch al to Henry al,PETTIGREW E,Branch al,Henry al,4,3,0.75,0,0,8,4,3,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99081,-78.897278,35.992974,-78.899062
+PETTIGREW E | Henry al to 544 Cozart av,PETTIGREW E,Henry al,544 Cozart av,3,3,1.0,0,0,8,6,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99081,-78.897278,35.992974,-78.899062
+PETTIGREW E | 544 Cozart av to Fayotteviiic,PETTIGREW E,544 Cozart av,Fayotteviiic,0,0,,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.989011,-78.896889,35.990308,-78.897489
+PETTIGREW E | Fayotteviiic to Elm,PETTIGREW E,Fayotteviiic,Elm,14,13,0.929,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988252,-78.896537,35.985204,-78.892587
+PETTIGREW E | Elm to Coleman al,PETTIGREW E,Elm,Coleman al,3,3,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988252,-78.896537,35.985204,-78.892587
+PETTIGREW E | Coleman al to 902 Grant,PETTIGREW E,Coleman al,902 Grant,13,13,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99068,-78.897332,35.990308,-78.897489
+PETTIGREW E | 902 Grant to Colfax,PETTIGREW E,902 Grant,Colfax,1,1,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.985204,-78.892587,35.984892,-78.891854
+PETTIGREW E | Colfax to 1104 Wilson J Murphy Marion,PETTIGREW E,Colfax,1104 Wilson J Murphy Marion,1,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984892,-78.891854,35.984527,-78.890997
+PETTIGREW E | 1104 Wilson J Murphy Marion to Alston av,PETTIGREW E,1104 Wilson J Murphy Marion,Alston av,1,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984527,-78.890997,35.984216,-78.890265
+PETTIGREW E | Alston av to Amber,PETTIGREW E,Alston av,Amber,11,8,0.727,0,0,1,0,0,block drawn,,35.983925,-78.889569,35.982798,-78.887029
+PETTIGREW E | Amber to Bemice,PETTIGREW E,Amber,Bemice,20,17,0.85,0,0,1,1,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.985204,-78.892587,35.984892,-78.891854
+PETTIGREW E | Bemice to Bacon,PETTIGREW E,Bemice,Bacon,4,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.98119,-78.883037,35.980821,-78.882143
+PETTIGREW E | Bacon to Barbee,PETTIGREW E,Bacon,Barbee,7,0,0.0,0,0,1,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984892,-78.891854,35.984527,-78.890997
+PETTIGREW E | Barbee to Scoffffins,PETTIGREW E,Barbee,Scoffffins,4,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984527,-78.890997,35.984216,-78.890265
+PETTIGREW E | Scoffffins to Carr,PETTIGREW E,Scoffffins,Carr,18,13,0.722,0,0,3,2,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.983925,-78.889569,35.982798,-78.887029
+PETTIGREW E | Carr to Asihton pi,PETTIGREW E,Carr,Asihton pi,4,0,0.0,0,0,1,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99081,-78.897278,35.992974,-78.899062
+PETTIGREW E | Asihton pi to Chapel Hill,PETTIGREW E,Asihton pi,Chapel Hill,3,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99081,-78.897278,35.992974,-78.899062
+PETTIGREW E | Gregson to Wilkerson av,PETTIGREW E,Gregson,Wilkerson av,1,0,0.0,0,0,1,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988252,-78.896537,35.985204,-78.892587
+PETTIGREW E | Wilkerson av to Milton av,PETTIGREW E,Wilkerson av,Milton av,4,0,0.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988252,-78.896537,35.985204,-78.892587
+PETTIGREW E | Milton av to Gattis,PETTIGREW E,Milton av,Gattis,0,0,,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984892,-78.891854,35.984527,-78.890997
+PETTIGREW E | Gattis to Powo,PETTIGREW E,Gattis,Powo,7,5,0.714,0,0,3,3,2,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984527,-78.890997,35.984216,-78.890265
+PETTIGREW E | Powo to Erwin,PETTIGREW E,Powo,Erwin,6,0,0.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988252,-78.896537,35.985204,-78.892587
+PETTIGREW E | Oregon to Chase,PETTIGREW E,Oregon,Chase,2,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.981513,-78.88382,35.98119,-78.883037
+PETTIGREW E | Chase to 14ih,PETTIGREW E,Chase,14ih,7,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984892,-78.891854,35.984527,-78.890997
+PETTIGREW E | 14ih to Anderson,PETTIGREW E,14ih,Anderson,3,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.985204,-78.892587,35.984892,-78.891854
+PETTIGREW E | Anderson to Alba,PETTIGREW E,Anderson,Alba,7,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984892,-78.891854,35.984527,-78.890997
+PETTIGREW E | Alba to Elder,PETTIGREW E,Alba,Elder,2,0,0.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.979651,-78.879348,35.979164,-78.878224
+PETTIGREW E | Elder to Pratt,PETTIGREW E,Elder,Pratt,4,0,0.0,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.979651,-78.879348,35.979164,-78.878224
+PETTIGREW E | Lyon's al to Neal,PETTIGREW E,Lyon's al,Neal,2,2,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.979164,-78.878224,35.978537,-78.876773
+PETTIGREW E | Neal to Itingling,PETTIGREW E,Neal,Itingling,3,3,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984527,-78.890997,35.984216,-78.890265
+PETTIGREW E | Itingling to Barmim,PETTIGREW E,Itingling,Barmim,1,1,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.978537,-78.876773,35.977992,-78.87562
+PETTIGREW E | Barmim to Crest,PETTIGREW E,Barmim,Crest,1,1,1.0,0,0,2,2,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.984216,-78.890265,35.983925,-78.889569
+PETTIGREW E | Crest to end,PETTIGREW E,Crest,end,6,5,0.833,0,0,2,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.983925,-78.889569,35.982798,-78.887029
 PETTIGREW ALLEY | start to end,PETTIGREW ALLEY,start,end,4,4,1.0,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99068,-78.897332,35.990308,-78.897489
 PICKETT | start to Moore,PICKETT,start,Moore,12,12,1.0,0,0,0,0,1,block drawn (historic Hayti trace),Pickett St (erased in Hayti) — 1936-37 Directory: 'Southeast from 601 Pine [S Roxboro]',35.9881,-78.9024,35.987532,-78.901681
 PICKETT | Moore to fionTd,PICKETT,Moore,fionTd,10,10,1.0,0,0,0,0,0,block drawn (historic Hayti trace),Pickett St (erased in Hayti) — 1936-37 Directory: 'Southeast from 601 Pine [S Roxboro]',35.987532,-78.901681,35.986965,-78.900962

@@ -19,15 +19,16 @@ ALSTON AVENUE N | Hopkins to Liberty,ALSTON AVENUE N,Hopkins,Liberty,4,0,0.0,0,0
 ALSTON AVENUE N | Liberty to end,ALSTON AVENUE N,Liberty,end,4,0,0.0,0,0,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99274,-78.886028,35.993523,-78.885995
 ALSTON AV JT | start to Granby,ALSTON AV JT,start,Granby,0,0,,0,0,0,0,1,not placed,street name not found today,,,,
 ALSTON AV JT | NtWlty to Drew,ALSTON AV JT,NtWlty,Drew,13,13,1.0,3,0,0,0,1,not placed,street name not found today,,,,
-ALSTON AV JT | Drew to Angrier av,ALSTON AV JT,Drew,Angrier av,12,2,0.167,0,4,4,0,1,not placed,street name not found today,,,,
-ALSTON AV JT | Angrier av to Kamseur,ALSTON AV JT,Angrier av,Kamseur,18,0,0.0,0,1,2,0,0,not placed,street name not found today,,,,
-ALSTON AV JT | Pettigxevr to Cole,ALSTON AV JT,Pettigxevr,Cole,13,0,0.0,0,6,4,0,0,not placed,street name not found today,,,,
-ALSTON AV JT | Cole to Simmons,ALSTON AV JT,Cole,Simmons,10,0,0.0,0,5,0,0,0,not placed,street name not found today,,,,
-ALSTON AV JT | Simmons to Holt,ALSTON AV JT,Simmons,Holt,11,0,0.0,0,4,1,0,0,not placed,street name not found today,,,,
-ALSTON AV JT | Holt to Linwood,ALSTON AV JT,Holt,Linwood,8,0,0.0,0,4,1,0,1,not placed,street name not found today,,,,
-ALSTON AV JT | Linwood to IHassey av,ALSTON AV JT,Linwood,IHassey av,6,0,0.0,0,1,2,0,0,not placed,street name not found today,,,,
-ALSTON AV JT | IHassey av to Walton,ALSTON AV JT,IHassey av,Walton,8,0,0.0,0,1,0,0,0,not placed,street name not found today,,,,
-ALSTON AV JT | Walton to end,ALSTON AV JT,Walton,end,2,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
+ALSTON AV JT | Drew to end,ALSTON AV JT,Drew,end,2,2,1.0,0,0,0,0,0,not placed,street name not found today,,,,
+ALSTON AV S | start to Angrier av,ALSTON AV S,start,Angrier av,10,0,0.0,0,4,4,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.987348,-78.887893,35.986072,-78.888541
+ALSTON AV S | Angrier av to Kamseur,ALSTON AV S,Angrier av,Kamseur,18,0,0.0,0,1,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.986072,-78.888541,35.984282,-78.889397
+ALSTON AV S | Pettigxevr to Cole,ALSTON AV S,Pettigxevr,Cole,13,0,0.0,0,6,4,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.983925,-78.889569,35.983242,-78.889909
+ALSTON AV S | Cole to Simmons,ALSTON AV S,Cole,Simmons,10,0,0.0,0,5,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.981687,-78.890691,35.981244,-78.890913
+ALSTON AV S | Simmons to Holt,ALSTON AV S,Simmons,Holt,11,0,0.0,0,4,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.981027,-78.891022,35.980938,-78.891067
+ALSTON AV S | Holt to Linwood,ALSTON AV S,Holt,Linwood,8,0,0.0,0,4,1,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.980938,-78.891067,35.979414,-78.891812
+ALSTON AV S | Linwood to IHassey av,ALSTON AV S,Linwood,IHassey av,6,0,0.0,0,1,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.979414,-78.891812,35.978469,-78.892214
+ALSTON AV S | IHassey av to Walton,ALSTON AV S,IHassey av,Walton,8,0,0.0,0,1,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.978469,-78.892214,35.977888,-78.892425
+ALSTON AV S | Walton to end,ALSTON AV S,Walton,end,2,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.977888,-78.892425,35.97713,-78.892711
 ALSTOIV AV S | start to Dupree,ALSTOIV AV S,start,Dupree,8,0,0.0,0,2,0,0,1,not placed,street name not found today,,,,
 ALSTOIV AV S | Dupree to Braawell,ALSTOIV AV S,Dupree,Braawell,6,0,0.0,0,3,0,0,0,not placed,street name not found today,,,,
 ALSTOIV AV S | Braawell to Lawson,ALSTOIV AV S,Braawell,Lawson,1,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
@@ -214,15 +215,15 @@ CASWELL PL | start to Swift av,CASWELL PL,start,Swift av,7,7,1.0,0,0,0,0,0,block
 CASWELL PL | Swift av to end,CASWELL PL,Swift av,end,8,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.002406,-78.91971,36.003088,-78.921184
 CATES AV | start to end,CATES AV,start,end,5,4,0.8,3,0,0,0,0,not placed,street name not found today,,,,
 CECIL | start to end,CECIL,start,end,2,2,1.0,1,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.971304,-78.90448,35.971072,-78.90372
-CEDAR | start to end,CEDAR,start,end,0,0,,0,0,1,0,0,not placed,neither cross street found meeting it today,,,,
+CEDAR | start to end,CEDAR,start,end,1,0,0.0,0,1,0,0,0,not placed,neither cross street found meeting it today,,,,
 CHAPEI HILL E | start to Honey,CHAPEI HILL E,start,Honey,0,0,,0,0,9,1,2,not placed,street name not found today,,,,
 CHAPEI HILL E | Honey to end,CHAPEI HILL E,Honey,end,5,0,0.0,0,0,8,0,7,not placed,street name not found today,,,,
-CHAPEL HILL B | start to Foster,CHAPEL HILL B,start,Foster,1,0,0.0,0,0,11,4,3,not placed,street name not found today,,,,
-CHAPEL HILL B | Foster to Corcoran,CHAPEL HILL B,Foster,Corcoran,1,0,0.0,0,0,2,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Corcoran to Holland,CHAPEL HILL B,Corcoran,Holland,0,0,,0,0,2,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Holland to Orange,CHAPEL HILL B,Holland,Orange,4,0,0.0,0,0,10,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Rigsbee av to Mangum,CHAPEL HILL B,Rigsbee av,Mangum,2,0,0.0,0,0,6,0,1,not placed,street name not found today,,,,
-CHAPEL HILL B | Mangum to end,CHAPEL HILL B,Mangum,end,1,0,0.0,0,0,2,0,0,not placed,street name not found today,,,,
+CHAPEL HILL E | start to Foster,CHAPEL HILL E,start,Foster,1,0,0.0,0,0,11,4,3,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996967,-78.903883,35.996951,-78.902026
+CHAPEL HILL E | Foster to Corcoran,CHAPEL HILL E,Foster,Corcoran,1,0,0.0,0,0,2,0,0,block drawn,,35.996948,-78.901686,35.996947,-78.901372
+CHAPEL HILL E | Corcoran to Holland,CHAPEL HILL E,Corcoran,Holland,0,0,,0,0,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996947,-78.90134,35.996948,-78.900618
+CHAPEL HILL E | Holland to Orange,CHAPEL HILL E,Holland,Orange,4,0,0.0,0,0,10,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996951,-78.902026,35.996947,-78.901691
+CHAPEL HILL E | Rigsbee av to Mangum,CHAPEL HILL E,Rigsbee av,Mangum,2,0,0.0,0,0,6,0,1,block drawn,,35.99695,-78.899913,35.996952,-78.899018
+CHAPEL HILL E | Mangum to end,CHAPEL HILL E,Mangum,end,1,0,0.0,0,0,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996952,-78.899018,35.996953,-78.898319
 CHAPEL HILL XV | start to Peabody,CHAPEL HILL XV,start,Peabody,2,0,0.0,0,0,12,0,1,not placed,street name not found today,,,,
 CHAPEL HILL XV | Peabody to Willard,CHAPEL HILL XV,Peabody,Willard,3,0,0.0,0,1,1,0,0,not placed,street name not found today,,,,
 CHAPEL HILL XV | Willard to Duke,CHAPEL HILL XV,Willard,Duke,4,0,0.0,0,0,2,0,0,not placed,street name not found today,,,,
@@ -266,7 +267,8 @@ CHESS PLACE | start to end,CHESS PLACE,start,end,8,8,1.0,0,0,0,0,0,not placed,st
 CHESTER | start to end,CHESTER,start,end,20,7,0.35,0,8,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.994484,-78.882791,35.996303,-78.882754
 CHESTNUT | start to end,CHESTNUT,start,end,20,20,1.0,6,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.986583,-78.902689,35.986229,-78.905837
 CHURCH IS | start to Parrish,CHURCH IS,start,Parrish,5,0,0.0,0,0,4,0,4,not placed,street name not found today,,,,
-CHURCH IS | Parrish to end,CHURCH IS,Parrish,end,3,0,0.0,0,0,9,1,1,not placed,street name not found today,,,,
+CHURCH IS | Parrish to end,CHURCH IS,Parrish,end,2,0,0.0,0,0,5,0,1,not placed,street name not found today,,,,
+CHURCH S | start to end,CHURCH S,start,end,1,0,0.0,0,0,4,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.994394,-78.899517,35.994938,-78.89905
 CLARK | start to end,CLARK,start,end,3,0,0.0,0,3,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.011801,-78.895971,36.011948,-78.899032
 CLAY | start to Angier av,CLAY,start,Angier av,1,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.983353,-78.87964,35.982795,-78.879908
 CLAY | Angier av to Carden,CLAY,Angier av,Carden,2,0,0.0,0,0,0,0,0,block drawn,,35.982795,-78.879908,35.982256,-78.880145
@@ -371,7 +373,7 @@ DILLARD S | start to Peabody,DILLARD S,start,Peabody,1,0,0.0,0,1,1,0,0,block dra
 DILLARD S | Peabody to Ramseur,DILLARD S,Peabody,Ramseur,1,0,0.0,0,0,0,0,0,block drawn,,35.991448,-78.896306,35.991099,-78.896604
 DILLARD S | Ramseur to Pettigrew,DILLARD S,Ramseur,Pettigrew,1,0,0.0,0,0,0,0,0,block drawn,,35.991099,-78.896604,35.990502,-78.897163
 DOLLAR AV | Knox to Englewood av,DOLLAR AV,Knox,Englewood av,1,0,0.0,0,0,0,0,0,block drawn,,36.013165,-78.90971,36.015047,-78.909578
-DOLLAR AV | Englewood av to end,DOLLAR AV,Englewood av,end,9,0,0.0,0,6,1,0,2,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.014982,-78.909583,36.016914,-78.909479
+DOLLAR AV | Englewood av to end,DOLLAR AV,Englewood av,end,10,0,0.0,0,7,0,0,2,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.014982,-78.909583,36.016914,-78.909479
 DOVER | start to Jackson,DOVER,start,Jackson,3,3,1.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
 DOVER | Jackson to end,DOVER,Jackson,end,6,6,1.0,0,0,1,1,1,not placed,neither cross street found meeting it today,,,,
 DOWD | start to Lynchburg,DOWD,start,Lynchburg,29,26,0.897,7,0,3,2,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000398,-78.895296,36.000316,-78.893883
@@ -533,11 +535,11 @@ FARGO | Enterprise to Lodge,FARGO,Enterprise,Lodge,9,9,1.0,0,0,0,0,0,block drawn
 FARGO | Lodge to Ellerbee,FARGO,Lodge,Ellerbee,3,1,0.333,0,1,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.982152,-78.90776,35.979607,-78.908276
 FARGO | Leon to end,FARGO,Leon,end,4,0,0.0,0,4,0,0,0,not placed,neither cross street found meeting it today,,,,
 FATIMA AV | start to Violet,FATIMA AV,start,Violet,9,9,1.0,2,0,1,1,0,not placed,street name not found today,,,,
-FATIMA AV | Violet to Mobile av,FATIMA AV,Violet,Mobile av,19,18,0.947,5,1,3,1,1,not placed,street name not found today,,,,
-FATIMA AV | Mobile av to Ray al,FATIMA AV,Mobile av,Ray al,5,4,0.8,1,1,3,3,0,not placed,street name not found today,,,,
-FATIMA AV | Ray al to Elm,FATIMA AV,Ray al,Elm,5,5,1.0,1,0,9,7,0,not placed,street name not found today,,,,
-FATIMA AV | Elm to end,FATIMA AV,Elm,end,10,9,0.9,0,0,4,3,2,not placed,street name not found today,,,,
-FAYETTEVILLE | start to StJoseph,FAYETTEVILLE,start,StJoseph,2,2,1.0,0,0,16,10,2,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.987345,-78.897664,35.986202,-78.898519
+FATIMA AV | Violet to end,FATIMA AV,Violet,end,13,13,1.0,2,0,0,0,1,not placed,street name not found today,,,,
+FAYETTEVILLE | start to Mobile av,FAYETTEVILLE,start,Mobile av,6,5,0.833,3,1,3,1,0,not placed,neither cross street found meeting it today,,,,
+FAYETTEVILLE | Mobile av to Ray al,FAYETTEVILLE,Mobile av,Ray al,5,4,0.8,1,1,3,3,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.987345,-78.897664,35.986202,-78.898519
+FAYETTEVILLE | Ray al to Elm,FAYETTEVILLE,Ray al,Elm,5,5,1.0,1,0,9,7,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.987345,-78.897664,35.986202,-78.898519
+FAYETTEVILLE | Elm to StJoseph,FAYETTEVILLE,Elm,StJoseph,12,11,0.917,0,0,20,13,4,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.987345,-78.897664,35.986202,-78.898519
 FAYETTEVILLE | StJoseph to Glenn,FAYETTEVILLE,StJoseph,Glenn,17,17,1.0,3,0,10,8,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.987345,-78.897664,35.986202,-78.898519
 FAYETTEVILLE | Glenn to Piedmont av,FAYETTEVILLE,Glenn,Piedmont av,5,5,1.0,3,0,2,2,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.985016,-78.897932,35.984471,-78.898177
 FAYETTEVILLE | Piedmont av to Banks al,FAYETTEVILLE,Piedmont av,Banks al,4,4,1.0,2,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.985016,-78.897932,35.984471,-78.898177
@@ -757,7 +759,7 @@ HILLSBOKO ROAD | start to Hicks,HILLSBOKO ROAD,start,Hicks,5,0,0.0,0,2,2,0,2,not
 HILLSBOKO ROAD | Hicks to Williams,HILLSBOKO ROAD,Hicks,Williams,17,0,0.0,0,8,5,0,1,not placed,street name not found today,,,,
 HILLSBOKO ROAD | Williams to Georgia av,HILLSBOKO ROAD,Williams,Georgia av,6,0,0.0,0,1,2,0,0,not placed,street name not found today,,,,
 HILLSBOKO ROAD | Georgia av to end,HILLSBOKO ROAD,Georgia av,end,17,13,0.765,8,0,3,1,0,not placed,street name not found today,,,,
-HILLSIDE AVENUE W | start to end,HILLSIDE AVENUE W,start,end,10,10,1.0,5,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.9866,-78.905995,35.98739,-78.902649
+HILLSIDE AVENUE W | start to end,HILLSIDE AVENUE W,start,end,11,11,1.0,6,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.9866,-78.905995,35.98739,-78.902649
 HOLLAND | start to end,HOLLAND,start,end,0,0,,0,0,4,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.998135,-78.901094,35.99769,-78.901112
 HOLLO WAY | start to Cleveland,HOLLO WAY,start,Cleveland,10,0,0.0,0,0,2,0,0,one corner only,block runs to start or end of street,35.995875,-78.897983,,
 HOLLO WAY | Cleveland to Roxboro,HOLLO WAY,Cleveland,Roxboro,0,0,,0,0,3,0,0,one corner only,other cross street not found meeting it today,35.995875,-78.897983,,
@@ -988,7 +990,7 @@ MAIN W | Geer to Trinity nv,MAIN W,Geer,Trinity nv,11,0,0.0,0,8,2,0,0,block draw
 MAIN W | Trinity nv to Seeman,MAIN W,Trinity nv,Seeman,3,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000624,-78.910221,36.001347,-78.911381
 MAIN W | Seeman to Markhain,MAIN W,Seeman,Markhain,16,0,0.0,0,12,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.002091,-78.912557,36.002325,-78.912932
 MAIN W | Markhain to Knox cir,MAIN W,Markhain,Knox cir,8,0,0.0,0,8,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.004297,-78.916442,36.005943,-78.91982
-UAXCUM S | start to end,UAXCUM S,start,end,3,1,0.333,0,0,9,3,1,not placed,street name not found today,,,,
+MANGUM S | start to end,MANGUM S,start,end,3,1,0.333,0,0,9,3,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.994289,-78.901273,35.994217,-78.901314
 MAPLE N | start to West,MAPLE N,start,West,17,0,0.0,0,8,2,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.985506,-78.880515,35.986741,-78.880545
 MAPLE N | West to Southgate,MAPLE N,West,Southgate,2,0,0.0,0,1,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988867,-78.880597,35.990373,-78.880611
 MAPLE N | Southgate to end,MAPLE N,Southgate,end,13,0,0.0,0,3,1,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.990373,-78.880611,35.992547,-78.880635
@@ -1497,7 +1499,7 @@ TAYLOR | Maple to Cherry Grove,TAYLOR,Maple,Cherry Grove,3,0,0.0,0,0,0,0,0,block
 TAYLOR | Cherry Grove to Driver av,TAYLOR,Cherry Grove,Driver av,2,0,0.0,0,1,0,0,0,block drawn,,35.988867,-78.879419,35.988867,-78.878348
 TAYLOR | Driver av to Gattis,TAYLOR,Driver av,Gattis,28,16,0.571,2,3,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.989281,-78.883137,35.988844,-78.881821
 TAYLOR | Gattis to Antes pi,TAYLOR,Gattis,Antes pi,13,13,1.0,3,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.991976,-78.889672,35.990895,-78.887489
-TAYLOR | Myrtle dr to end,TAYLOR,Myrtle dr,end,1,1,1.0,1,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.990895,-78.887489,35.990412,-78.886215
+TAYLOR | Myrtle dr to end,TAYLOR,Myrtle dr,end,1,1,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.990895,-78.887489,35.990412,-78.886215
 TOBY | start to Short al,TOBY,start,Short al,2,0,0.0,0,0,1,0,0,not placed,street name not found today,,,,
 TOBY | Short al to Lyon,TOBY,Short al,Lyon,8,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
 TRINITY AVENUE E | start to Short al,TRINITY AVENUE E,start,Short al,7,0,0.0,0,4,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.005375,-78.894175,36.005355,-78.892515

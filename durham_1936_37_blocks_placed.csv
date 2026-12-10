@@ -325,7 +325,7 @@ CLUB BLVD W | 2100 Carolina av to Oval dr,CLUB BLVD W,2100 Carolina av,Oval dr,9
 CLUB BLVD W | Oval dr to 2300 Virginia,CLUB BLVD W,Oval dr,2300 Virginia,7,0,0.0,0,5,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.017534,-78.928371,36.017586,-78.929744
 CLUB BLVD W | 2300 Virginia to 2321 Alabama,CLUB BLVD W,2300 Virginia,2321 Alabama,11,0,0.0,0,7,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.017586,-78.929744,36.017661,-78.931854
 CLUB BLVD W | 2321 Alabama to Georgia av,CLUB BLVD W,2321 Alabama,Georgia av,13,0,0.0,0,10,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.01689,-78.911874,36.01692,-78.913085
-CLUB BLVD W | Georgia av to end,CLUB BLVD W,Georgia av,end,6,0,0.0,0,2,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.017751,-78.93412,36.017813,-78.93631
+CLUB BLVD W | Georgia av to end,CLUB BLVD W,Georgia av,end,7,0,0.0,0,2,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.017751,-78.93412,36.017813,-78.93631
 CLYDE | start to end,CLYDE,start,end,4,4,1.0,0,0,0,0,0,not placed,street name not found today,,,,
 COBB E | start to end,COBB E,start,end,13,13,1.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
 COBB W | start to South,COBB W,start,South,4,4,1.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
@@ -1529,7 +1529,8 @@ TRINITY AVENUE W | Orient to Duke,TRINITY AVENUE W,Orient,Duke,0,0,,0,0,2,0,0,bl
 TRINITY AVENUE W | Duke to end,TRINITY AVENUE W,Duke,end,11,0,0.0,0,0,1,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.005482,-78.901375,36.005492,-78.901994
 TRINITY AV W | start to Gregson,TRINITY AV W,start,Gregson,22,0,0.0,0,2,2,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.005482,-78.901375,36.005492,-78.901994
 TRINITY AV W | Gregson to end,TRINITY AV W,Gregson,end,19,0,0.0,0,9,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.005513,-78.908266,36.00553,-78.911156
-TROY | start to end,TROY,start,end,21,0,0.0,0,1,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.978513,-78.882219,35.976523,-78.883324
+TROY | start to end,TROY,start,end,17,0,0.0,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.978513,-78.882219,35.976523,-78.883324
+TRUCE | start to end,TRUCE,start,end,4,0,0.0,0,1,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.98297,-78.872895,35.983837,-78.872927
 TUCKER | start to end,TUCKER,start,end,7,7,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.000373,-78.889455,36.001648,-78.889521
 UMSTEAD | start to Pine,UMSTEAD,start,Pine,9,9,1.0,2,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.982827,-78.897496,35.982937,-78.893942
 UMSTEAD | Pine to Mason,UMSTEAD,Pine,Mason,2,2,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.982126,-78.906555,35.982152,-78.90776
