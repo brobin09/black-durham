@@ -43,6 +43,12 @@ small,.mute{color:#625c52} .item{margin:0 0 9px}
 button.link{border:0;background:none;padding:0;font:inherit;color:#7f1010;text-decoration:underline;cursor:pointer;text-align:left;font-weight:bold}
 input[type=search]{width:100%;box-sizing:border-box;padding:7px;font:inherit;margin-bottom:8px;border:1px solid #ccc;border-radius:4px}
 .warnbox{background:#faf5eb;border:1px solid #ddd3c0;border-left:4px solid #e8782a;padding:7px 9px;font-size:13px;margin:8px 0}
+.guide-list{margin:6px 0 12px;padding-left:18px}
+.guide-list li{margin:6px 0}
+.trybar{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+.trybtn{font:bold 12.5px Helvetica,Arial,sans-serif;padding:5px 9px;border:1px solid #7f1010;background:#faf5eb;color:#7f1010;border-radius:4px;cursor:pointer}
+.trybtn:hover{background:#7f1010;color:#fff}
+.legend-mini{display:grid;grid-template-columns:auto 1fr;gap:5px 10px;align-items:center;font-size:13px;background:#faf5eb;border:1px solid #ddd3c0;border-radius:4px;padding:8px 10px;margin:8px 0 12px}
 @media(max-width:760px){header{max-height:40%;overflow:auto;padding:8px 12px}main{flex-direction:column}#map{min-height:52%}aside{width:auto;height:48%;border-left:0;border-top:1px solid #ddd3c0}}
 </style></head><body>
 <div class="sitebar"><nav aria-label="Site"><a href="index.html">Home</a><a href="map.html" aria-current="page">Map</a><a href="hayti-corridor.html">Hayti & Corridors</a><a href="institutions.html">Institution Files</a><a href="threads.html">Threads</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D</a><a href="updates.html">Updates</a><a class="badge" href="https://github.com/brobin09/black-durham/issues/new" target="_blank" rel="noopener">Send a correction</a></nav></div>
@@ -55,10 +61,10 @@ input[type=search]{width:100%;box-sizing:border-box;padding:7px;font:inherit;mar
     <small class="mute">(<a href="https://www.loc.gov/item/sanborn06400_010/" target="_blank" rel="noopener">LOC 1950</a> · <a href="https://www.loc.gov/item/sanborn06400_009/" target="_blank" rel="noopener">1937</a> · <a href="https://www.loc.gov/item/sanborn06400_008/" target="_blank" rel="noopener">1913</a>)</small>
   </span>
 </p>
-<p class="mute"><b>Drafted by AI, unchecked by a historian.</b> Source: Hill’s Durham City Directories (Internet Archive / DigitalNC) &amp; US Census TIGER/Line 2024 streets. <a href="hayti-corridor.html">Walk Hayti (Fayetteville &amp; Pettigrew) house-by-house →</a></p>
+<p class="mute"><b>What you’re looking at:</b> Every colored line is one city block from Hill’s Durham City Directories (1919–1950), shaded by how many residents were marked Black; every black dot (●) is a Black business, church, school, or office. Click any line or dot to inspect it, or switch years and overlays above. <a href="hayti-corridor.html">Walk 18 corridors building-by-building on the 1950 Sanborn map →</a></p>
 <details><summary><b>Why the map looks this way (and why Hayti has gaps)</b></summary>
 <p>Each directory’s Street Guide lists residents street by street between cross streets, marking Black residents with <code>*</code> in 1919–20 and <code>(c)</code> from 1930 through 1950 (plus a homeowner symbol <code>©</code> from 1936–37 onward). Each block is colored by the share of its home listings marked colored.</p>
-<p>Blocks are placed only on <b>today’s Durham street grid</b> (US Census TIGER/Line 2024 roads and address ranges). Because 1960s–70s Hayti Urban Renewal and the Durham Freeway (NC-147) erased or severed major Black streets — including <b>Pine, Glenn, East Proctor, Matthews, Carrington, Whitted, Mobile Avenue, Ramsey, Smith, and Pickett</b> — Black homes fall off today’s map at a much higher rate than unmarked homes. That gap is a historical finding, not an omission; see the <b>Not on map</b> tab.</p></details>
+<p>Blocks are anchored to <b>today’s Durham street grid</b> (US Census TIGER/Line 2024 roads and address ranges) plus 12 recovered historic Hayti traces and 5 renamed streets. Because 1960s–70s Hayti Urban Renewal and the Durham Freeway (NC-147) erased or severed major Black streets — including <b>Pine, Glenn, East Proctor, Matthews, Carrington, Whitted, Mobile Avenue, Ramsey, Smith, and Pickett</b> — Black homes still fall off today’s map at a higher rate than unmarked homes. That gap is a historical finding, not an omission; see the <b>Not on map</b> tab. <i>Drafted by AI, unchecked by a historian.</i></p></details>
 <p class="gap" id="gap"></p>
 <div class="nbbar" id="nbbar"><b>Jump to neighborhood:</b> <button type="button" id="nb-all">All Durham</button></div>
 <p class="key">
@@ -103,11 +109,55 @@ function gapText() {
 
 const panel = document.getElementById('panel'), nav = document.getElementById('nav');
 const tabs = {};
+let activeTab = 'Start here';
 function show(name, ...args) {
+  if (typeof name === 'string') activeTab = name;
   for (const b of nav.children) b.setAttribute('aria-pressed', b.textContent === name);
   panel.textContent = ''; panel.scrollTop = 0;
   (typeof name === 'function' ? name : tabs[name])(...args);
 }
+
+tabs['Start here'] = () => {
+  const N = Y.numbers;
+  add(panel, 'h2', `How to read & explore this map (${year})`);
+  add(panel, 'p', `You are looking at ${num(N.res)} home listings (${num(N.res_c)} marked colored) and ${num(Y.bodies.length)} Black businesses & institutions from the ${year} Hill’s Durham City Directory, mapped block by block across Durham.`);
+  const lg = add(panel, 'div', null, 'legend-mini');
+  const addLeg = (swHtml, txt) => {
+    const s = document.createElement('span'); s.innerHTML = swHtml; lg.append(s);
+    add(lg, 'span', txt);
+  };
+  addLeg('<i class="sw" style="background:#7f1010"></i>', '75%+ of homes on this block marked colored');
+  addLeg('<i class="sw" style="background:#e8782a"></i>', '26–74% marked colored (mixed / transitional block)');
+  addLeg('<i class="sw" style="background:#8a8f98"></i>', '25% or less marked colored');
+  addLeg('<i class="sw" style="border-top:4px dashed #7f1010;height:0"></i>', 'Dashed line: vanished Hayti street, renamed street (Pine/Walltown), or address-range estimate');
+  addLeg('<span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 0 0 1px #666;margin-left:3px"></span>', 'Black business, church, school, bank, or office (hover for name, click to open file)');
+
+  add(panel, 'h3', 'Try messing with the map');
+  const tb = add(panel, 'div', null, 'trybar');
+  const mkTry = (label, fn) => { const b = add(tb, 'button', label, 'trybtn'); b.type = 'button'; b.onclick = fn; };
+  mkTry('1950 Sanborn over Hayti', () => { setYear('1950'); focusSanborn(35.9866, -78.8980, 17); });
+  mkTry('Zoom to Black Wall St', () => { focusSanborn(35.9958, -78.9008, 18); });
+  mkTry('Search businesses', () => show('Businesses & institutions'));
+  mkTry('See erased streets', () => show('Not on map'));
+
+  add(panel, 'h3', 'Ways to explore');
+  const ol = add(panel, 'ol', null, 'guide-list');
+  const steps = [
+    ['Switch years at the top (1919-20 → 1950): ', 'Compare how Black neighborhoods grew across Hayti, East End, West End, Walltown, Hickstown, and College Heights — and watch Black homeownership (©) rise from 1936–37 to 1950.'],
+    ['Click any colored street block: ', 'Opens that block’s resident count, share marked colored, homeowner (©) count, businesses on the block, and a one-click button to inspect the houses on the 1950 Sanborn map.'],
+    ['Click any black dot (●): ', 'Opens that business or institution’s short history, directory listings, Carolina Times mentions, and links to NC Highway Markers, Wikipedia, and Open Durham.'],
+    ['Turn on the 1950 Sanborn Map: ', 'Check “1950 Sanborn Map” at the top and slide the opacity bar to compare 1950 building footprints directly under today’s streets and NC-147.'],
+    ['Swap basemaps & toggle layers: ', 'Hover or click the stacked-layers icon in the top-right corner of the map to switch between USGS Topo, USGS Aerial (satellite), and OpenStreetMap, or turn blocks and dots on/off.'],
+    ['Jump by neighborhood or search: ', 'Use the “Jump to neighborhood” pills above the map, or open “Businesses & institutions” in this panel to search by name or street.'],
+  ];
+  for (const [b, rest] of steps) {
+    const li = add(ol, 'li');
+    add(li, 'b', b);
+    li.append(rest);
+  }
+  const p = add(panel, 'p', null, 'mute');
+  p.innerHTML = 'Want to walk individual street numbers? Open <a href="hayti-corridor.html">Hayti &amp; Corridors</a> (18 streets house-by-house over the 1950 Sanborn map) or see full statistics in the <b>Numbers</b> tab. <i>Drafted by AI, unchecked by a historian.</i>';
+};
 
 tabs['Numbers'] = () => {
   const N = Y.numbers;
@@ -268,7 +318,7 @@ tabs['Downloads'] = () => {
   }
   add(panel, 'h3', 'Institution Files (JSON)');
   const pj = add(panel, 'div', null, 'item');
-  const aj = add(pj, 'a', 'institutions.json (639 files + Carolina Times crosswalk)');
+  const aj = add(pj, 'a', 'institutions.json (740 files + 3,650 Carolina Times hits)');
   aj.href = 'institutions.json'; aj.download = 'institutions.json';
   add(panel, 'h3', 'How to read this map');
   add(panel, 'p', 'A home listing is one named resident line; businesses/institutions are identified by keyword rules. Solid lines are placed by exact cross-street intersections; dashed lines by TIGER/Line 2024 address ranges. Every number is an AI-drafted Provisional Pattern until checked against original scans.', 'mute');
@@ -322,6 +372,7 @@ function drawYear() {
       if (small) continue;
       layer = L.circleMarker(s.pts[0], {radius: 6.5, color: colour(s), weight: 2, fill: true, fillOpacity: 0}).addTo(corners);
     }
+    layer.bindTooltip(el('span', `${s.street} (${s.from}–${s.to}): ${s.col}/${s.res} marked colored — click for details`), {sticky: true});
     layer.on('click', () => openSegment(s));
   }
   for (const b of Y.bodies) {
@@ -337,7 +388,7 @@ function drawYear() {
 function setYear(y) {
   year = y; Y = D.years[y];
   for (const b of document.querySelectorAll('#years button')) b.setAttribute('aria-pressed', b.textContent === y);
-  gapText(); drawYear(); show('Numbers');
+  gapText(); drawYear(); show(tabs[activeTab] ? activeTab : 'Start here');
 }
 const ybar = document.getElementById('years');
 const firstSpan = ybar.querySelector('span');
