@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Durham — Updates &amp; Operational Stop Log</title>
+<style>
+.sitebar{flex:none;background:#f6f1e7;border-bottom:1px solid #ddd3c0;font:14px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.02em}
+.sitebar nav{display:flex;flex-wrap:wrap;gap:0 22px;max-width:1040px;margin:0 auto;padding:4px 20px;border:0}
+.sitebar a{color:#1c1a17;text-decoration:none;padding:10px 0 8px;border-bottom:2px solid transparent;white-space:nowrap}
+.sitebar a:hover{color:#7f1010}
+.sitebar a[aria-current]{color:#7f1010;border-bottom-color:#7f1010;font-weight:bold}
+.sitebar a.badge{margin-left:auto;color:#625c52;font-size:12px}
+@media(max-width:600px){.sitebar{font-size:13px}.sitebar nav{gap:0 14px;padding:2px 12px}.sitebar a{padding:8px 0 6px}.sitebar a.badge{margin-left:0}}
+.sitebar nav{max-width:920px}
+body{margin:0;background:#f6f1e7;color:#1c1a17;font:16px/1.55 Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
+main{max-width:920px;margin:0 auto;padding:28px 20px 44px}
+h1{font-size:36px;line-height:1.1;margin:0 0 14px} h2{font-size:24px;margin:28px 0 10px}
+.warn{background:#fffdf8;border:1px solid #ddd3c0;border-left:5px solid #7f1010;padding:12px 16px;font-size:15px}
+table{border-collapse:collapse;width:100%;background:#fffdf8;border:1px solid #ddd3c0;font:14px/1.45 Helvetica,Arial,sans-serif;margin-bottom:24px}
+th{font-weight:bold;color:#625c52;background:#faf5eb}
+td,th{border-bottom:1px solid #e8e0d0;padding:10px 12px;text-align:left;vertical-align:top}
+td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+</style></head><body>
+<div class="sitebar"><nav aria-label="Site"><a href="index.html">Home</a><a href="map.html">Map</a><a href="hayti-corridor.html">Hayti Corridor</a><a href="institutions.html">Institution Files</a><a href="threads.html">Threads</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D</a><a href="updates.html" aria-current="page">Updates</a><a class="badge" href="https://github.com/brobin09/black-durham/issues/new" target="_blank" rel="noopener">Send a correction</a></nav></div>
+<main>
+<h1>Updates &amp; Operational Stop Log</h1>
+<p class="warn"><b>AI Draft — Unchecked by a Historian.</b> Built using Source-Centered Distant Reading. Every figure is a Provisional Pattern or Lead until checked against the original page scan by a historian. Note: 1919–20 and 1930 directories are pre-1931 U.S. public domain; post-1930 directories (1936–37, 1940, 1950) and <i>Carolina Times</i> issues require rights/renewal review before broad reuse of page images or verbatim text.</p>
+
+<h2>Operational Stop Log</h2>
+<table>
+  <tr><th>Date</th><th>Volume &amp; Page</th><th>Triggering Anomaly</th><th>Facsimile / Audit Finding</th><th>Rule / Codebook Action</th></tr>
+  <tr><td>2026-12-10</td><td>1930 Street Guide, PDF pp. 795–796 (printed pp. 821–822)</td><td>Low-text audit found 33 &amp; 25 chars; street sequence jumped from Watts to Williams.</td><td><b>[Checked Finding]</b> Rendered PNGs confirm an entire physical leaf was torn out before scanning, wiping out Weaver, Wells, West, Whitted, Wilkerson, and Willard Streets.</td><td>Skipped pp. 795–796 in parser; documented gap in 1930 map banner and Numbers panel.</td></tr>
+  <tr><td>2026-12-10</td><td>1919–20 Street Guide, PDF p. 460 (Fayetteville St.)</td><td>Strict literal <code>*</code> matched only 3 of 53 colored entries on p. 460 (94% loss).</td><td><b>[Checked Finding]</b> Scan confirms 53 printed <code>*</code> marks OCR’d as <code>'</code>, <code>•</code>, or <code>*</code>.</td><td>Parser matches leading <code>[*'’•♦]</code> before occupant names for 1919–20 (53/53 recall on p. 460, 0 false positives).</td></tr>
+  <tr><td>2026-12-10</td><td>1936–37 Street Guide, PDF p. 650 (Fayetteville St.)</td><td>Known Black households/firms appeared unmarked in OCR.</td><td><b>[Checked Finding]</b> Scan shows publisher omitted <code>(c)</code> on printed page for 606 Moore Cottie S © (marked in 1930) and 707 Bankers Fire Ins. Co.</td><td>Preserved printed mark faithfully; added verified Black institution list only for known civic/corporate landmarks with explicit <code>nc</code> flag.</td></tr>
+  <tr><td>2026-12-10</td><td>1940 (p. 610) &amp; 1950 (p. 683) Street Guides</td><td>~4–6% of colored entries had mangled <code>(c)</code> marks in raw OCR.</td><td><b>[Checked Finding]</b> Scans confirm printed <code>(c)</code> misread as <code>(e)</code>, <code>&lt;c)</code>, <code>(c&gt;</code>, or <code>(c</code>.</td><td>Relaxed regex recovers all tested misreads with 0 false positives; 1950 expanded suburbs flagged on map.</td></tr>
+  <tr><td>2026-12-10</td><td>Today’s Streets Geocoding Audit (All 5 Years)</td><td>Black homes placed at 10.5 to 29.8 percentage points lower than unmarked homes on TIGER/Line 2024 streets.</td><td><b>[Provisional Pattern]</b> Driven by renamed/erased Hayti &amp; downtown streets (Pine, Glenn, E. Proctor, Matthews, Carrington, Whitted, Willard, Mobile Av, Ramsey, Smith, Pickett).</td><td>Added 5 verified renames and 12 approximate historic traces (dashed lines on Map), lifting colored placement to 55.1%–74.2%; exact pre-1960 lot lines await georeferenced 1937 Sanborn sheets.</td></tr>
+</table>
+
+<h2>Build Updates</h2>
+<table>
+  <tr><th>Date</th><th>Update</th><th>What it showed</th></tr>
+  <tr><td>2026-12-10</td><td><b>Next Pass:</b> Vanished Hayti &amp; Walltown street recovery, Three Historical Threads (<code>threads.html</code>), Historian Commentary Notebook (<code>notebook.html</code>), and GitHub Pages public repo prep</td><td>Colored block placement rose +13 to +19 points across all 5 years (55.1% in 1919–20 to 74.2% in 1950). Dashed historic Hayti traces now appear on the 5-Year Map alongside three linked historical threads and a local browser commentary notebook.</td></tr>
+  <tr><td>2026-12-10</td><td>Built <b>Black Durham in 3D</b> (<code>terrain.html</code>)</td><td>10 × 10 km USGS 3DEP bare-earth LiDAR terrain (78.8–141.4 m relief, 3.5× exaggeration), historic USGS 1:24k quad ↔ 2026 US Topo crossfade, 24 verified Black Durham pins, 8-stop guided tour, and CC BY 4.0 ambient jazz.</td></tr>
+  <tr><td>2026-12-10</td><td>Built draft Black Durham website (Home, 5-Year Map, Hayti Corridor, Institution Files, Updates)</td><td>57,316 Street Guide lines across 5 years; 639 Black institution files (61 matched across 250 local <i>Carolina Times</i> issues, 898 page mentions); house-by-house Fayetteville &amp; Pettigrew corridor across all 5 years.</td></tr>
+  <tr><td>2026-12-10</td><td>Geocoded all 5 years against US Census TIGER/Line 2024 roads &amp; address ranges</td><td>Marked-colored placement ranged from 38.6% (1919–20) to 58.0% (1950), vs. 49.1% to 81.6% for unmarked homes.</td></tr>
+  <tr><td>2026-12-10</td><td>Step 2 Pilot: 5 Fayetteville St. pages audited against rendered PNGs + 50-line check sheet</td><td>Verified column-aware <code>-bbox-layout</code> parsing, race-mark recovery, and homeowner <code>©</code> extraction.</td></tr>
+  <tr><td>2026-12-10</td><td>Step 1 Source Report &amp; Download of 5 Hill’s Durham Directories (1919–20, 1930, 1936–37, 1940, 1950)</td><td>3,762 PDF pages audited; 1930 torn leaves caught; 64 <i>Carolina Times</i> issues overlap 1937–1950.</td></tr>
+</table>
+</main></body></html>
