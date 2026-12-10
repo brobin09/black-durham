@@ -43,7 +43,13 @@ input[type=search]{width:100%;box-sizing:border-box;padding:7px;font:inherit;mar
 <div class="sitebar"><nav aria-label="Site"><a href="index.html">Home</a><a href="map.html" aria-current="page">Map</a><a href="hayti-corridor.html">Hayti Corridor</a><a href="institutions.html">Institution Files</a><a href="threads.html">Threads</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D</a><a href="updates.html">Updates</a><a class="badge" href="https://github.com/brobin09/black-durham/issues/new" target="_blank" rel="noopener">Send a correction</a></nav></div>
 <header>
 <h1>Black Durham, 1919–1950: homes, homeownership, businesses &amp; institutions</h1>
-<p id="years" role="group" aria-label="Directory year"><b>Year:</b> </p>
+<p id="years" role="group" aria-label="Directory year"><b>Year:</b>
+  <span style="margin-left:14px;display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;vertical-align:middle">
+    <label style="cursor:pointer;font-weight:bold;color:#7f1010"><input type="checkbox" id="sanborn-on" style="accent-color:#7f1010;vertical-align:middle"> 1950 Sanborn Map</label>
+    <input type="range" id="sanborn-op" min="20" max="100" value="88" title="Sanborn map opacity" style="width:78px;accent-color:#7f1010;vertical-align:middle">
+    <small class="mute">(<a href="https://www.loc.gov/item/sanborn06400_010/" target="_blank" rel="noopener">LOC 1950</a> · <a href="https://www.loc.gov/item/sanborn06400_009/" target="_blank" rel="noopener">1937</a> · <a href="https://www.loc.gov/item/sanborn06400_008/" target="_blank" rel="noopener">1913</a>)</small>
+  </span>
+</p>
 <p class="mute"><b>Drafted by AI, unchecked by a historian.</b> Source: Hill’s Durham City Directories (Internet Archive / DigitalNC) &amp; US Census TIGER/Line 2024 streets. <a href="hayti-corridor.html">Walk Hayti (Fayetteville &amp; Pettigrew) house-by-house →</a></p>
 <details><summary><b>Why the map looks this way (and why Hayti has gaps)</b></summary>
 <p>Each directory’s Street Guide lists residents street by street between cross streets, marking Black residents with <code>*</code> in 1919–20 and <code>(c)</code> from 1930 through 1950 (plus a homeowner symbol <code>©</code> from 1936–37 onward). Each block is colored by the share of its home listings marked colored.</p>
@@ -137,6 +143,14 @@ function openBody(b) {
     if (!b.marked) add(panel, 'p', 'No race mark printed on this line (matched as known Black institution — verify on scan).', 'mute');
     if (b.status === 'not placed') add(panel, 'p', 'Not on map: its street/block could not be matched to today’s streets.', 'mute');
     else if (b.status === 'block drawn (address range)') add(panel, 'p', 'Placed via TIGER/Line 2024 house-number range along today’s street.', 'mute');
+    if (b.pts && b.pts.length) {
+      const sp = add(panel, 'p');
+      const sb = add(sp, 'button', 'View this address on 1950 Sanborn Map (zoom 19) →', 'link');
+      sb.onclick = () => {
+        const a = b.pts[0], z = b.pts[1] || b.pts[0];
+        focusSanborn((a[0] + z[0]) / 2, (a[1] + z[1]) / 2, 19);
+      };
+    }
     const f = b.file ? D.files[b.file] : null;
     if (!f) { add(panel, 'p', 'No linked institution file matched automatically.', 'mute'); return; }
     add(panel, 'h3', 'Institution file: ' + f.name);
@@ -168,6 +182,14 @@ function openSegment(s) {
     add(panel, 'div', `${s.res} homes, ${s.col} marked colored (${pct(s.col, s.res)}) · ${s.org} businesses/inst · ${s.vac} vacant`);
     if (s.own_c || s.own_u) add(panel, 'div', `Homeowners (©): ${s.own_c} colored, ${s.own_u} unmarked`, 'mute');
     add(panel, 'p', `Placement: ${s.status}`, 'mute');
+    if (s.pts && s.pts.length) {
+      const sp = add(panel, 'p');
+      const sb = add(sp, 'button', 'Inspect houses on 1950 Sanborn Map (zoom 18) →', 'link');
+      sb.onclick = () => {
+        const a = s.pts[0], z = s.pts[s.pts.length - 1];
+        focusSanborn((a[0] + z[0]) / 2, (a[1] + z[1]) / 2, 18);
+      };
+    }
     const here = Y.bodies.filter(b => b.block === s.block);
     if (here.length) {
       add(panel, 'h3', `Black businesses & institutions on this block (${here.length})`);
@@ -233,13 +255,30 @@ for (const name of Object.keys(tabs)) {
   b.onclick = () => show(name);
 }
 
-const map = L.map('map', {maxZoom: 19, preferCanvas: true}).setView([35.990, -78.898], 14);
-const osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '© OpenStreetMap contributors'});
-const usgs = n => L.tileLayer(`https://basemap.nationalmap.gov/arcgis/rest/services/${n}/MapServer/tile/{z}/{y}/{x}`, {maxZoom: 19, maxNativeZoom: 16, attribution: 'USGS The National Map · Roads: US Census TIGER/Line 2024'});
+const SANBORN_1950_URL = 'https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn06400_010-main-2024-04-06__kFOrON.tif';
+const map = L.map('map', {maxZoom: 20, preferCanvas: true}).setView([35.990, -78.898], 14);
+const osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 20, maxNativeZoom: 19, attribution: '© OpenStreetMap contributors'});
+const usgs = n => L.tileLayer(`https://basemap.nationalmap.gov/arcgis/rest/services/${n}/MapServer/tile/{z}/{y}/{x}`, {maxZoom: 20, maxNativeZoom: 16, attribution: 'USGS The National Map · Roads: US Census TIGER/Line 2024'});
+const sanborn1950 = L.tileLayer(SANBORN_1950_URL, {maxZoom: 20, maxNativeZoom: 20, minZoom: 10, opacity: 0.88, attribution: '<a href="https://oldinsurancemaps.net/viewer/durham-nc/" target="_blank">OldInsuranceMaps.net</a> · <a href="https://www.loc.gov/item/sanborn06400_010/" target="_blank">1950 Sanborn (LOC Public Domain)</a>'});
 const base = usgs('USGSTopo').addTo(map);
 const homes = L.layerGroup().addTo(map), corners = L.layerGroup().addTo(map), dots = L.layerGroup().addTo(map);
 L.control.layers({'USGS Topo': base, 'USGS Aerial': usgs('USGSImageryTopo'), 'OpenStreetMap': osm},
-  {'Homes by block': homes, 'One-corner blocks': corners, 'Black businesses & institutions': dots}, {collapsed: true}).addTo(map);
+  {'1950 Sanborn Map (LOC)': sanborn1950, 'Homes by block': homes, 'One-corner blocks': corners, 'Black businesses & institutions': dots}, {collapsed: true}).addTo(map);
+
+const sbCheck = document.getElementById('sanborn-on'), sbOp = document.getElementById('sanborn-op');
+function setSanborn(on) {
+  sbCheck.checked = !!on;
+  if (on) { if (!map.hasLayer(sanborn1950)) sanborn1950.addTo(map); }
+  else { if (map.hasLayer(sanborn1950)) map.removeLayer(sanborn1950); }
+}
+sbCheck.onchange = () => setSanborn(sbCheck.checked);
+sbOp.oninput = () => sanborn1950.setOpacity(Number(sbOp.value) / 100);
+map.on('overlayadd', e => { if (e.layer === sanborn1950) sbCheck.checked = true; });
+map.on('overlayremove', e => { if (e.layer === sanborn1950) sbCheck.checked = false; });
+function focusSanborn(lat, lon, z) {
+  setSanborn(true);
+  map.setView([lat, lon], z || 18);
+}
 
 const colour = s => !s.res ? '#8a8f98' : (s.col / s.res >= .75 ? '#7f1010' : s.col / s.res > .25 ? '#e8782a' : '#8a8f98');
 
@@ -276,9 +315,12 @@ function setYear(y) {
   for (const b of document.querySelectorAll('#years button')) b.setAttribute('aria-pressed', b.textContent === y);
   gapText(); drawYear(); show('Numbers');
 }
+const ybar = document.getElementById('years');
+const firstSpan = ybar.querySelector('span');
 for (const y of Object.keys(D.years)) {
-  const b = add(document.getElementById('years'), 'button', y);
+  const b = el('button', y);
   b.type = 'button'; b.onclick = () => setYear(y);
+  ybar.insertBefore(b, firstSpan);
 }
 setYear('1940');
 setTimeout(() => map.invalidateSize(), 0);
