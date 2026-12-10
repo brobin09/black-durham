@@ -1185,8 +1185,8 @@ PARK AV | Evergreen to end,PARK AV,Evergreen,end,1,0,0.0,0,0,1,0,0,block drawn (
 PARKER | start to Vickers av,PARKER,start,Vickers av,4,1,0.25,0,2,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.992667,-78.909207,35.992923,-78.911849
 PARKER | Vickers av to Shepherd,PARKER,Vickers av,Shepherd,3,0,0.0,0,2,2,0,0,block drawn,,35.992923,-78.911672,35.99292,-78.913127
 PARKER | Shepherd to end,PARKER,Shepherd,end,6,0,0.0,0,4,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99292,-78.913127,35.992925,-78.914307
-PARRISH AV E | start to Church,PARRISH AV E,start,Church,8,0,0.0,0,0,14,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.995569,-78.900196,35.994938,-78.89905
-PARRISH AV E | Church to end,PARRISH AV E,Church,end,5,0,0.0,0,0,10,0,5,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.994938,-78.89905,35.994315,-78.897909
+PARRISH E | start to Church,PARRISH E,start,Church,8,0,0.0,0,0,14,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.995569,-78.900196,35.994938,-78.89905
+PARRISH E | Church to end,PARRISH E,Church,end,5,0,0.0,0,0,10,0,5,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.994938,-78.89905,35.994315,-78.897909
 PARRISH W | start to Corcoran,PARRISH W,start,Corcoran,5,1,0.2,0,0,27,11,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99565,-78.900344,35.996295,-78.901537
 PARRISH PLACE | start to Walker,PARRISH PLACE,start,Walker,5,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996295,-78.901537,35.996461,-78.902193
 PARRISH PLACE | Walker to end,PARRISH PLACE,Walker,end,16,0,0.0,0,4,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996295,-78.901537,35.996461,-78.902193

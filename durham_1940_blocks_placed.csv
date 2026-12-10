@@ -209,8 +209,9 @@ CARROLL | Lafcewood av to Wells,CARROLL,Lafcewood av,Wells,4,0,0.0,0,3,0,0,0,blo
 CARROLL | Wells to end,CARROLL,Wells,end,1,0,0.0,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.985572,-78.916793,35.98446,-78.916905
 CASE | start to Caswell pi,CASE,start,Caswell pi,10,0,0.0,0,1,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.005912,-78.921585,36.00518,-78.92209
 CASE | Caswell pi to Page,CASE,Caswell pi,Page,8,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.004023,-78.922982,36.002904,-78.923794
-CASE | Page to Swift av,CASE,Page,Swift av,11,7,0.636,0,1,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.002904,-78.923794,36.002454,-78.924096
-CASE | Swift av to end,CASE,Swift av,end,8,0,0.0,0,0,0,0,0,not placed,neither cross street found meeting it today,,,,
+CASE | Page to end,CASE,Page,end,4,0,0.0,0,1,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.002904,-78.923794,36.002454,-78.924096
+CASWELL PL | start to Swift av,CASWELL PL,start,Swift av,7,7,1.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.002406,-78.91971,36.003088,-78.921184
+CASWELL PL | Swift av to end,CASWELL PL,Swift av,end,8,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,36.002406,-78.91971,36.003088,-78.921184
 CATES AV | start to end,CATES AV,start,end,5,4,0.8,3,0,0,0,0,not placed,street name not found today,,,,
 CECIL | start to end,CECIL,start,end,2,2,1.0,1,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.971304,-78.90448,35.971072,-78.90372
 CEDAR | start to end,CEDAR,start,end,0,0,,0,0,1,0,0,not placed,neither cross street found meeting it today,,,,
@@ -221,18 +222,20 @@ CHAPEL HILL B | Foster to Corcoran,CHAPEL HILL B,Foster,Corcoran,1,0,0.0,0,0,2,0
 CHAPEL HILL B | Corcoran to Holland,CHAPEL HILL B,Corcoran,Holland,0,0,,0,0,2,0,0,not placed,street name not found today,,,,
 CHAPEL HILL B | Holland to Orange,CHAPEL HILL B,Holland,Orange,4,0,0.0,0,0,10,0,0,not placed,street name not found today,,,,
 CHAPEL HILL B | Rigsbee av to Mangum,CHAPEL HILL B,Rigsbee av,Mangum,2,0,0.0,0,0,6,0,1,not placed,street name not found today,,,,
-CHAPEL HILL B | Mangum to Peabody,CHAPEL HILL B,Mangum,Peabody,3,0,0.0,0,0,14,0,1,not placed,street name not found today,,,,
-CHAPEL HILL B | Peabody to Willard,CHAPEL HILL B,Peabody,Willard,3,0,0.0,0,1,1,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Willard to Duke,CHAPEL HILL B,Willard,Duke,4,0,0.0,0,0,2,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Duke to Greggon,CHAPEL HILL B,Duke,Greggon,4,0,0.0,0,3,2,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Greggon to Vickers av,CHAPEL HILL B,Greggon,Vickers av,7,0,0.0,0,3,4,0,1,not placed,street name not found today,,,,
-CHAPEL HILL B | Vickers av to Yates av,CHAPEL HILL B,Vickers av,Yates av,1,0,0.0,0,1,1,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Yates av to Shepherd,CHAPEL HILL B,Yates av,Shepherd,6,0,0.0,0,3,5,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Shepherd to Arnette av,CHAPEL HILL B,Shepherd,Arnette av,8,0,0.0,0,3,3,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Arnette av to Milton av,CHAPEL HILL B,Arnette av,Milton av,5,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | Milton av to gros Shaw,CHAPEL HILL B,Milton av,gros Shaw,4,0,0.0,0,1,6,0,0,not placed,street name not found today,,,,
-CHAPEL HILL B | gros Shaw to Gattis,CHAPEL HILL B,gros Shaw,Gattis,14,0,0.0,0,6,2,0,1,not placed,street name not found today,,,,
-CHAPEL HILL B | Gattis to end,CHAPEL HILL B,Gattis,end,0,0,,0,0,0,0,1,not placed,street name not found today,,,,
+CHAPEL HILL B | Mangum to end,CHAPEL HILL B,Mangum,end,1,0,0.0,0,0,2,0,0,not placed,street name not found today,,,,
+CHAPEL HILL XV | start to Peabody,CHAPEL HILL XV,start,Peabody,2,0,0.0,0,0,12,0,1,not placed,street name not found today,,,,
+CHAPEL HILL XV | Peabody to Willard,CHAPEL HILL XV,Peabody,Willard,3,0,0.0,0,1,1,0,0,not placed,street name not found today,,,,
+CHAPEL HILL XV | Willard to Duke,CHAPEL HILL XV,Willard,Duke,4,0,0.0,0,0,2,0,0,not placed,street name not found today,,,,
+CHAPEL HILL XV | Duke to Greggon,CHAPEL HILL XV,Duke,Greggon,4,0,0.0,0,3,2,0,0,not placed,street name not found today,,,,
+CHAPEL HILL XV | Greggon to Vickers av,CHAPEL HILL XV,Greggon,Vickers av,7,0,0.0,0,3,4,0,1,not placed,street name not found today,,,,
+CHAPEL HILL XV | Vickers av to Yates av,CHAPEL HILL XV,Vickers av,Yates av,1,0,0.0,0,1,1,0,0,not placed,street name not found today,,,,
+CHAPEL HILL XV | Yates av to end,CHAPEL HILL XV,Yates av,end,2,0,0.0,0,0,3,0,0,not placed,street name not found today,,,,
+CHAPEL HILL W | start to Shepherd,CHAPEL HILL W,start,Shepherd,4,0,0.0,0,3,2,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996938,-78.91178,35.996931,-78.912056
+CHAPEL HILL W | Shepherd to Arnette av,CHAPEL HILL W,Shepherd,Arnette av,8,0,0.0,0,3,3,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996908,-78.912938,35.996858,-78.914327
+CHAPEL HILL W | Arnette av to Milton av,CHAPEL HILL W,Arnette av,Milton av,5,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996908,-78.912938,35.996858,-78.914327
+CHAPEL HILL W | Milton av to gros Shaw,CHAPEL HILL W,Milton av,gros Shaw,4,0,0.0,0,1,6,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996845,-78.915034,35.996793,-78.915757
+CHAPEL HILL W | gros Shaw to Gattis,CHAPEL HILL W,gros Shaw,Gattis,14,0,0.0,0,6,2,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996793,-78.915757,35.996725,-78.917446
+CHAPEL HILL W | Gattis to end,CHAPEL HILL W,Gattis,end,0,0,,0,0,0,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996721,-78.917563,35.996692,-78.91905
 CHAPEL HILL ROAD | start to House av,CHAPEL HILL ROAD,start,House av,11,0,0.0,0,8,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.992057,-78.922173,35.990607,-78.923778
 CHAPEL HILL ROAD | House av to Gunter,CHAPEL HILL ROAD,House av,Gunter,10,0,0.0,0,5,0,0,0,block drawn,,35.990589,-78.923788,35.989649,-78.924487
 CHAPEL HILL ROAD | Gunter to Dean,CHAPEL HILL ROAD,Gunter,Dean,5,0,0.0,0,4,0,0,0,block drawn,,35.989649,-78.924487,35.988929,-78.924984
@@ -353,7 +356,8 @@ DACIAN AV | Gregtfon to end,DACIAN AV,Gregtfon,end,16,0,0.0,0,10,0,0,1,block dra
 DALE AVENUE | start to end,DALE AVENUE,start,end,10,0,0.0,0,1,1,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988426,-78.890424,35.987887,-78.890266
 DAVIS | start to end,DAVIS,start,end,13,13,1.0,0,0,0,0,1,not placed,street name not found today,,,,
 DAWKINS | start to Linwood av,DAWKINS,start,Linwood av,14,14,1.0,4,0,1,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.982872,-78.899673,35.98134,-78.900046
-DAWKINS | Linwood av to end,DAWKINS,Linwood av,end,8,8,1.0,1,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.982872,-78.899673,35.98134,-78.900046
+DAWKINS | Linwood av to end,DAWKINS,Linwood av,end,4,4,1.0,1,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.982872,-78.899673,35.98134,-78.900046
+DAW \ | start to end,DAW \,start,end,4,4,1.0,0,0,0,0,0,not placed,street name not found today,,,,
 DEAN | start to end,DEAN,start,end,5,0,0.0,0,1,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.988344,-78.923651,35.988947,-78.924971
 DELAWARE | start to end,DELAWARE,start,end,2,0,0.0,0,2,0,0,0,not placed,neither cross street found meeting it today,,,,
 DEMEIUUS | start to Greg-son,DEMEIUUS,start,Greg-son,4,0,0.0,0,4,0,0,0,not placed,street name not found today,,,,
@@ -962,7 +966,9 @@ MAIN E | Driver av to Guthrie av,MAIN E,Driver av,Guthrie av,9,0,0.0,0,2,1,0,0,b
 MAIN E | Guthrie av to Briggs,MAIN E,Guthrie av,Briggs,6,0,0.0,0,1,0,0,0,block drawn,,35.985868,-78.876151,35.986091,-78.875113
 MAIN E | Briggs to Benjamin,MAIN E,Briggs,Benjamin,17,0,0.0,0,7,0,0,2,block drawn,,35.986091,-78.875113,35.986563,-78.868707
 MAIN E | Benjamin to end,MAIN E,Benjamin,end,0,0,,0,0,0,0,2,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.987444,-78.866152,35.987914,-78.864788
-MAIN W | start to Corcoran,MAIN W,start,Corcoran,19,1,0.053,0,0,90,0,11,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.995976,-78.902353,35.996967,-78.903883
+MAIN W | start to end,MAIN W,start,end,2,1,0.5,0,0,7,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.995031,-78.900657,35.995705,-78.901868
+MAW W | start to end,MAW W,start,end,16,0,0.0,0,0,77,0,10,not placed,street name not found today,,,,
+MAIN W | start to Corcoran,MAIN W,start,Corcoran,1,0,0.0,0,0,6,0,1,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.995976,-78.902353,35.996967,-78.903883
 MAIN W | Corcoran to Market,MAIN W,Corcoran,Market,11,0,0.0,0,0,38,0,11,block drawn,,35.995705,-78.901868,35.995976,-78.902353
 MAIN W | Market to Chapel Hill,MAIN W,Market,Chapel Hill,18,0,0.0,0,0,38,0,11,block drawn,,35.995976,-78.902353,35.996888,-78.903906
 MAIN W | Five Points to Cigarette,MAIN W,Five Points,Cigarette,2,0,0.0,0,0,15,1,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.995705,-78.901868,35.995976,-78.902353
@@ -1183,8 +1189,9 @@ PARRISH E | start to Church,PARRISH E,start,Church,4,0,0.0,0,0,10,0,2,block draw
 PARRISH E | Church to end,PARRISH E,Church,end,4,0,0.0,0,0,10,0,2,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.994938,-78.89905,35.994315,-78.897909
 PARRISH W | start to Orange,PARRISH W,start,Orange,0,0,,0,0,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99565,-78.900344,35.996295,-78.901537
 PARRISH W | Orange to end,PARRISH W,Orange,end,5,2,0.4,0,0,21,13,2,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99565,-78.900344,35.996295,-78.901537
-PABRISH W | start to Walker,PABRISH W,start,Walker,4,0,0.0,0,0,5,0,0,not placed,street name not found today,,,,
-PABRISH W | Walker to end,PABRISH W,Walker,end,16,0,0.0,0,4,0,0,0,not placed,street name not found today,,,,
+PABRISH W | start to end,PABRISH W,start,end,1,0,0.0,0,0,5,0,0,not placed,street name not found today,,,,
+PARRISH PI | start to Walker,PARRISH PI,start,Walker,3,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99565,-78.900344,35.996295,-78.901537
+PARRISH PI | Walker to end,PARRISH PI,Walker,end,16,0,0.0,0,4,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996295,-78.901537,35.996461,-78.902193
 PEABOOY K | start to Church,PEABOOY K,start,Church,1,1,1.0,0,0,4,2,1,not placed,street name not found today,,,,
 PEABOOY K | Roxboro to Queen,PEABOOY K,Roxboro,Queen,0,0,,0,0,6,0,1,not placed,street name not found today,,,,
 PEABOOY K | Queen to Dillard,PEABOOY K,Queen,Dillard,1,0,0.0,0,0,1,0,1,not placed,street name not found today,,,,

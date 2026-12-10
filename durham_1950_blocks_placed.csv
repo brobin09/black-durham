@@ -1560,11 +1560,10 @@ PARKER | Meuse to Shepherd,PARKER,Meuse,Shepherd,4,0,0.0,0,2,1,0,0,block drawn (
 PARKER | Shepherd to Arnette av,PARKER,Shepherd,Arnette av,3,0,0.0,0,3,0,0,0,block drawn,,35.99292,-78.913127,35.992925,-78.914307
 PARRISH E | start to N Church,PARRISH E,start,N Church,3,0,0.0,0,0,13,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.994938,-78.89905,35.994315,-78.897909
 PARRISH E | N Church to N Roxboro,PARRISH E,N Church,N Roxboro,4,0,0.0,0,0,12,0,0,block drawn,,35.994938,-78.89905,35.994315,-78.897909
-PARRISH W | start to end,PARRISH W,start,end,0,0,,0,0,4,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99565,-78.900344,35.996295,-78.901537
-ARRISH W | start to N Corcoran,ARRISH W,start,N Corcoran,2,0,0.0,0,0,8,0,0,not placed,street name not found today,,,,
-ARRISH PLACE | start to Walker,ARRISH PLACE,start,Walker,2,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
-ARRISH PLACE | Walker to treet,ARRISH PLACE,Walker,treet,5,0,0.0,0,2,1,0,0,not placed,street name not found today,,,,
-ARRISH PLACE | treet to Ramseur,ARRISH PLACE,treet,Ramseur,3,0,0.0,0,0,0,0,0,not placed,street name not found today,,,,
+PARRISH W | start to N Corcoran,PARRISH W,start,N Corcoran,2,0,0.0,0,0,12,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.996295,-78.901537,35.996461,-78.902193
+PARRISH PLACE | start to Walker,PARRISH PLACE,start,Walker,2,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99565,-78.900344,35.996295,-78.901537
+PARRISH PLACE | Walker to treet,PARRISH PLACE,Walker,treet,5,0,0.0,0,2,1,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99565,-78.900344,35.996295,-78.901537
+PARRISH PLACE | treet to Ramseur,PARRISH PLACE,treet,Ramseur,3,0,0.0,0,0,0,0,0,block drawn (address range),placed via TIGER/Line 2024 house-number range,35.99565,-78.900344,35.996295,-78.901537
 EABODY E | start to S Roxboro,EABODY E,start,S Roxboro,0,0,,0,0,3,0,0,not placed,street name not found today,,,,
 EABODY E | S Roxboro to S Queen,EABODY E,S Roxboro,S Queen,1,0,0.0,0,0,6,0,0,not placed,street name not found today,,,,
 EABODY E | S Queen to S Dillard,EABODY E,S Queen,S Dillard,1,0,0.0,0,0,2,0,0,not placed,street name not found today,,,,
