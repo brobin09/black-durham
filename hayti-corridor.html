@@ -102,8 +102,10 @@ function draw() {
     `${curYear}: showing ${shown.toLocaleString()} placed listings on Fayetteville & Pettigrew Streets (${cShown.toLocaleString()} marked colored${ownShown ? ', ' + ownShown.toLocaleString() + ' homeowners' : ''}). Drafted by AI, unchecked.`;
 }
 
+const YEAR_ORDER = ['1919-20', '1930', '1936-37', '1940', '1950'];
 const ywrap = document.getElementById('yrbtns');
-for (const y of Object.keys(C)) {
+for (const y of YEAR_ORDER) {
+  if (!C[y]) continue;
   const b = document.createElement('button');
   b.type = 'button'; b.textContent = y;
   b.onclick = () => {
@@ -114,6 +116,6 @@ for (const y of Object.keys(C)) {
   ywrap.appendChild(b);
 }
 for (const id of ['fc','fu','fo','fb']) document.getElementById(id).onchange = draw;
-ywrap.querySelectorAll('button')[2].click(); // start on 1936-37
+ywrap.querySelectorAll('button')[4].click(); // start on 1950 (matches 1950 Sanborn overlay)
 setTimeout(() => map.invalidateSize(), 0);
 </script></body></html>
