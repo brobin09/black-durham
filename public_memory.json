@@ -1,0 +1,412 @@
+{
+  "note": "Verified live public-history links connecting 1919-1950 Black Durham directory entries to Wikipedia, NC DNCR Highway Historical Markers, Open Durham, and local Durham preservation sites. All URLs checked HTTP 200 on 2026-12-10.",
+  "markers": [
+    {
+      "code": "G-109",
+      "title": "John Merrick (1859–1919)",
+      "location": "Fayetteville Rd. & Cornwallis Rd., Durham",
+      "connection": "Co-founder of North Carolina Mutual Life Insurance Co., Mechanics & Farmers Bank, and Lincoln Hospital (1919–20 Directory PDF p. 101).",
+      "inst_id": "north-carolina-mutual-life-insurance",
+      "links": [
+        {"type": "NC Highway Marker", "label": "NC DNCR Marker G-109", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-109"},
+        {"type": "Wikipedia", "label": "John Merrick", "url": "https://en.wikipedia.org/wiki/John_Merrick_(insurance)"}
+      ]
+    },
+    {
+      "code": "G-116",
+      "title": "Black Wall Street",
+      "location": "W. Parrish St., Downtown Durham",
+      "connection": "Parrish Street financial district anchored by N.C. Mutual (114 W. Parrish) and Mechanics & Farmers Bank (116 W. Parrish), paired with Hayti.",
+      "inst_id": "mechanics-and-farmers-bank",
+      "links": [
+        {"type": "NC Highway Marker", "label": "NC DNCR Marker G-116", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-116"},
+        {"type": "Wikipedia", "label": "Black Wall Street (Durham)", "url": "https://en.wikipedia.org/wiki/Black_Wall_Street_(Durham,_North_Carolina)"}
+      ]
+    },
+    {
+      "code": "G-138",
+      "title": "Algonquin Tennis Club",
+      "location": "Fayetteville St. corridor, Durham",
+      "connection": "Founded 1922; hosted American Tennis Association tournaments and the 1935 founding of the Durham Committee on Negro Affairs. Appears in our directories & Carolina Times.",
+      "inst_id": "algonquin-tennis-club",
+      "links": [
+        {"type": "NC Highway Marker", "label": "NC DNCR Marker G-138", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-138"},
+        {"type": "Local History", "label": "Open Durham (Hayti)", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    {
+      "code": "G-123",
+      "title": "Royal Ice Cream Sit-In (1957)",
+      "location": "Dowd St. & N. Roxboro St., East End",
+      "connection": "June 23, 1957 desegregation sit-in on Dowd Street — the same East End Black corridor documented in our 1930–1950 directories (424 Dowd St. East End Barber Shop & 593 East End homes).",
+      "inst_id": "east-end-barber-shop",
+      "links": [
+        {"type": "NC Highway Marker", "label": "NC DNCR Marker G-123", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-123"},
+        {"type": "Wikipedia", "label": "Royal Ice Cream sit-in", "url": "https://en.wikipedia.org/wiki/Royal_Ice_Cream_sit-in"}
+      ]
+    },
+    {
+      "code": "G-130",
+      "title": "Rose Butler Browne (1897–1986)",
+      "location": "Near N.C. Central University, Fayetteville St.",
+      "connection": "Educator and civil rights leader who chaired the Education Dept. at North Carolina College for Negroes / N.C. College at Durham (1801–2109 Fayetteville St.).",
+      "inst_id": "north-carolina-college-at-durham",
+      "links": [
+        {"type": "NC Highway Marker", "label": "NC DNCR Marker G-130", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-130"},
+        {"type": "Wikipedia", "label": "North Carolina Central University", "url": "https://en.wikipedia.org/wiki/North_Carolina_Central_University"}
+      ]
+    },
+    {
+      "code": "G-48",
+      "title": "Pauli Murray (1910–1985)",
+      "location": "Carroll St. (West End) & Hillside High context",
+      "connection": "Civil rights lawyer, writer (Proud Shoes), and Episcopal priest raised in Durham's West End and valedictorian of Hillside High School.",
+      "inst_id": "hillside-park-high-school",
+      "links": [
+        {"type": "NC Highway Marker", "label": "NC DNCR Marker G-48", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-48"},
+        {"type": "Wikipedia", "label": "Pauli Murray", "url": "https://en.wikipedia.org/wiki/Pauli_Murray"},
+        {"type": "Local History", "label": "Pauli Murray Center", "url": "https://www.paulimurraycenter.com/"}
+      ]
+    }
+  ],
+  "neighborhoods": [
+    {
+      "id": "hayti",
+      "name": "Hayti / Southside",
+      "lat": 35.9860,
+      "lon": -78.8975,
+      "zoom": 16,
+      "dir_1950": "1,263 placed colored homes (29.1% homeowners)",
+      "today": "Northern commercial core (500–700 Fayetteville & Pettigrew) demolished by 1960s–70s Urban Renewal & NC-147; St. Joseph's A.M.E. preserved as Hayti Heritage Center.",
+      "links": [
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"},
+        {"type": "Local History", "label": "Hayti Heritage Center", "url": "https://www.hayti.org/"}
+      ]
+    },
+    {
+      "id": "black-wall-street",
+      "name": "Black Wall Street (W. Parrish St.)",
+      "lat": 35.9957,
+      "lon": -78.9022,
+      "zoom": 17,
+      "dir_1950": "114–116 W. Parrish St. financial anchor (all 5 years)",
+      "today": "Historic Parrish Street corridor marked by NC Highway Marker G-116; Mechanics & Farmers Bank continues operating today.",
+      "links": [
+        {"type": "Wikipedia", "label": "Black Wall Street (Durham)", "url": "https://en.wikipedia.org/wiki/Black_Wall_Street_(Durham,_North_Carolina)"},
+        {"type": "NC Highway Marker", "label": "NC DNCR Marker G-116", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-116"},
+        {"type": "Local History", "label": "Museum of Durham History", "url": "https://www.museumofdurhamhistory.org/"}
+      ]
+    },
+    {
+      "id": "east-end",
+      "name": "East End / Albright (NE)",
+      "lat": 36.0005,
+      "lon": -78.8905,
+      "zoom": 15,
+      "dir_1950": "593 placed colored homes (22.8% homeowners)",
+      "today": "Anchored by Dowd, Gray, Drew, Canal, and N. Elizabeth streets; site of the 1957 Royal Ice Cream Sit-In (Marker G-123).",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: East End", "url": "https://www.opendurham.org/category/neighborhood/east-end"},
+        {"type": "Wikipedia", "label": "Royal Ice Cream sit-in", "url": "https://en.wikipedia.org/wiki/Royal_Ice_Cream_sit-in"},
+        {"type": "NC Highway Marker", "label": "NC DNCR Marker G-123", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-123"}
+      ]
+    },
+    {
+      "id": "west-end",
+      "name": "West End / Lyon Park",
+      "lat": 35.9895,
+      "lon": -78.9125,
+      "zoom": 15,
+      "dir_1950": "501 placed colored homes (20.6% homeowners)",
+      "today": "Kent, Moreland, Cornell, Willard, and Carroll streets; home to First Calvary Baptist Church, Lyon Park, and the Pauli Murray Center.",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: West End", "url": "https://www.opendurham.org/category/neighborhood/west-end"},
+        {"type": "Open Durham", "label": "Open Durham: Lyon Park", "url": "https://www.opendurham.org/category/neighborhood/lyon-park"},
+        {"type": "Local History", "label": "Pauli Murray Center", "url": "https://www.paulimurraycenter.com/"}
+      ]
+    },
+    {
+      "id": "college-heights",
+      "name": "College Heights / NCCU / Pearsontown",
+      "lat": 35.9735,
+      "lon": -78.9012,
+      "zoom": 15,
+      "dir_1950": "401 placed colored homes (55.4% homeowners — highest in Durham)",
+      "today": "Anchored by North Carolina Central University (1801–2109 Fayetteville St.), Formosa/Pekoe/Dupree residential blocks, and Pearsontown.",
+      "links": [
+        {"type": "Wikipedia", "label": "North Carolina Central University", "url": "https://en.wikipedia.org/wiki/North_Carolina_Central_University"},
+        {"type": "Wikipedia", "label": "James E. Shepard", "url": "https://en.wikipedia.org/wiki/James_E._Shepard"},
+        {"type": "Local History", "label": "NCCU Official Site", "url": "https://www.nccu.edu/"}
+      ]
+    },
+    {
+      "id": "walltown",
+      "name": "Walltown (NW)",
+      "lat": 36.0135,
+      "lon": -78.9145,
+      "zoom": 16,
+      "dir_1950": "333 placed colored homes (24.9% homeowners)",
+      "today": "North of Duke East Campus; historic numbered streets (2nd–6th) renamed Lancaster, Onslow, Berkeley, and Clarendon.",
+      "links": [
+        {"type": "Wikipedia", "label": "Walltown, Durham", "url": "https://en.wikipedia.org/wiki/Walltown_(Durham,_North_Carolina)"},
+        {"type": "Open Durham", "label": "Open Durham: Walltown", "url": "https://www.opendurham.org/category/neighborhood/walltown"}
+      ]
+    },
+    {
+      "id": "hickstown",
+      "name": "Hickstown / Crest Street (West Durham)",
+      "lat": 36.0045,
+      "lon": -78.9325,
+      "zoom": 15,
+      "dir_1950": "74 Crest St. lines + W. Pettigrew / Jordan / Neal / Pratt",
+      "today": "Historic post-emancipation Black community west of Duke, largely displaced and relocated during 1970s–80s NC-147 construction.",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: Crest Street", "url": "https://www.opendurham.org/category/neighborhood/crest-street"},
+        {"type": "Local History", "label": "Museum of Durham History", "url": "https://www.museumofdurhamhistory.org/"}
+      ]
+    },
+    {
+      "id": "bragtown",
+      "name": "Bragtown (North Durham)",
+      "lat": 36.0345,
+      "lon": -78.8940,
+      "zoom": 14,
+      "dir_1950": "97 placed colored homes (added as covered suburb in 1950)",
+      "today": "Historic Black northern suburb along Roxboro Rd., Glendale Ave., Hamlin, Belvin, and Ferrell.",
+      "links": [
+        {"type": "Wikipedia", "label": "Braggtown, Durham", "url": "https://en.wikipedia.org/wiki/Braggtown,_Durham,_North_Carolina"},
+        {"type": "Local History", "label": "Preservation Durham", "url": "https://www.preservationdurham.org/"}
+      ]
+    }
+  ],
+  "institutions": {
+    "north-carolina-mutual-life-insurance": {
+      "status_today": "Founded 1898 on Parrish St. ('Black Wall Street'); iconic 1965 Mutual Plaza tower still stands in downtown Durham.",
+      "marker": "NC Highway Markers G-116 (Black Wall Street) & G-109 (John Merrick)",
+      "links": [
+        {"type": "Wikipedia", "label": "N.C. Mutual Life Insurance Co.", "url": "https://en.wikipedia.org/wiki/North_Carolina_Mutual_Life_Insurance_Company"},
+        {"type": "Wikipedia", "label": "John Merrick", "url": "https://en.wikipedia.org/wiki/John_Merrick_(insurance)"},
+        {"type": "Wikipedia", "label": "C. C. Spaulding", "url": "https://en.wikipedia.org/wiki/Charles_Clinton_Spaulding"},
+        {"type": "Wikipedia", "label": "Dr. Aaron M. Moore", "url": "https://en.wikipedia.org/wiki/Aaron_McDuffie_Moore"},
+        {"type": "NC Highway Marker", "label": "Marker G-116 (Black Wall Street)", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-116"},
+        {"type": "NC Highway Marker", "label": "Marker G-109 (John Merrick)", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-109"}
+      ]
+    },
+    "mechanics-and-farmers-bank": {
+      "status_today": "Founded 1907 on Parrish St.; continues operating today as M&F Bank — one of the oldest Black-owned banks in the U.S.",
+      "marker": "NC Highway Marker G-116 (Black Wall Street)",
+      "links": [
+        {"type": "Wikipedia", "label": "Mechanics & Farmers Bank", "url": "https://en.wikipedia.org/wiki/Mechanics_and_Farmers_Bank"},
+        {"type": "Wikipedia", "label": "Black Wall Street (Durham)", "url": "https://en.wikipedia.org/wiki/Black_Wall_Street_(Durham,_North_Carolina)"},
+        {"type": "NC Highway Marker", "label": "Marker G-116 (Black Wall Street)", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-116"}
+      ]
+    },
+    "st-joseph-ame-church": {
+      "status_today": "1891 brick sanctuary at 800 Fayetteville St. saved from Urban Renewal demolition; National Register landmark now operating as the Hayti Heritage Center.",
+      "links": [
+        {"type": "Wikipedia", "label": "St. Joseph's A.M.E. Church", "url": "https://en.wikipedia.org/wiki/St._Joseph%27s_African_Methodist_Episcopal_Church"},
+        {"type": "Open Durham", "label": "Open Durham Building File", "url": "https://www.opendurham.org/buildings/st-josephs-ame-church-hayti-heritage-center"},
+        {"type": "Local History", "label": "Hayti Heritage Center", "url": "https://www.hayti.org/"}
+      ]
+    },
+    "white-rock-baptist-church": {
+      "status_today": "Historic 602 Fayetteville St. sanctuary demolished for NC-147 Urban Renewal; active congregation rebuilt on Fayetteville St. (3400 Fayetteville St.).",
+      "links": [
+        {"type": "Wikipedia", "label": "White Rock Baptist Church", "url": "https://en.wikipedia.org/wiki/White_Rock_Baptist_Church"},
+        {"type": "Open Durham", "label": "Open Durham Building File", "url": "https://www.opendurham.org/buildings/white-rock-baptist-church"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "carolina-times": {
+      "status_today": "Historic 612½ Fayetteville St. office erased by Urban Renewal; newspaper continues under editor Louis Austin's legacy ('The Truth Unbridled').",
+      "links": [
+        {"type": "Wikipedia", "label": "The Carolina Times", "url": "https://en.wikipedia.org/wiki/The_Carolina_Times"},
+        {"type": "Wikipedia", "label": "Louis Austin", "url": "https://en.wikipedia.org/wiki/Louis_Austin"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "north-carolina-college-at-durham": {
+      "status_today": "Active HBCU campus today as North Carolina Central University (NCCU) along 1801–2109 Fayetteville St.",
+      "marker": "NC Highway Marker G-130 (Rose Butler Browne)",
+      "links": [
+        {"type": "Wikipedia", "label": "North Carolina Central University", "url": "https://en.wikipedia.org/wiki/North_Carolina_Central_University"},
+        {"type": "Wikipedia", "label": "Dr. James E. Shepard", "url": "https://en.wikipedia.org/wiki/James_E._Shepard"},
+        {"type": "NC Highway Marker", "label": "Marker G-130 (Rose Butler Browne)", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-130"},
+        {"type": "Local History", "label": "NCCU Official Site", "url": "https://www.nccu.edu/"}
+      ]
+    },
+    "lincoln-hospital": {
+      "status_today": "Founded 1901; 1924 Fayetteville St. hospital complex operated until 1976 (legacy continues as Lincoln Community Health Center).",
+      "links": [
+        {"type": "Wikipedia", "label": "Lincoln Hospital (Durham)", "url": "https://en.wikipedia.org/wiki/Lincoln_Hospital_(Durham,_North_Carolina)"},
+        {"type": "Wikipedia", "label": "Dr. Aaron M. Moore", "url": "https://en.wikipedia.org/wiki/Aaron_McDuffie_Moore"},
+        {"type": "Local History", "label": "Durham Markers (HMDB)", "url": "https://www.hmdb.org/results.asp?Search=County&State=North%20Carolina&County=Durham%20County"}
+      ]
+    },
+    "durham-colored-library-stanford-l-warren": {
+      "status_today": "Opened 1916 at 501 Fayetteville St.; 1940 building at 1201 Fayetteville St. still operates today as Durham County Library's Stanford L. Warren Branch.",
+      "links": [
+        {"type": "Local History", "label": "Stanford L. Warren Branch Library", "url": "https://durhamcountylibrary.org/location/stanford-l-warren-branch-library/"},
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "hillside-park-high-school": {
+      "status_today": "Durham's historic Black public high school (alma mater of Pauli Murray); continues operating today as Hillside High School.",
+      "marker": "NC Highway Marker G-48 (Pauli Murray)",
+      "links": [
+        {"type": "Wikipedia", "label": "Hillside High School (Durham)", "url": "https://en.wikipedia.org/wiki/Hillside_High_School_(Durham,_North_Carolina)"},
+        {"type": "Wikipedia", "label": "Pauli Murray", "url": "https://en.wikipedia.org/wiki/Pauli_Murray"},
+        {"type": "Local History", "label": "Pauli Murray Center", "url": "https://www.paulimurraycenter.com/"}
+      ]
+    },
+    "algonquin-tennis-club": {
+      "status_today": "Founded 1922; site of the 1935 founding of the Durham Committee on Negro Affairs (DCNA). Commemorated by NC Highway Marker G-138.",
+      "marker": "NC Highway Marker G-138 (Algonquin Tennis Club)",
+      "links": [
+        {"type": "NC Highway Marker", "label": "Marker G-138 (Algonquin Tennis Club)", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-138"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"},
+        {"type": "Local History", "label": "Museum of Durham History", "url": "https://www.museumofdurhamhistory.org/"}
+      ]
+    },
+    "bankers-fire-insurance": {
+      "status_today": "707½ Fayetteville St. headquarters (shared with Hunter Masonic Temple) demolished during Urban Renewal; no standalone state highway marker yet.",
+      "links": [
+        {"type": "Wikipedia", "label": "Black Wall Street (Durham)", "url": "https://en.wikipedia.org/wiki/Black_Wall_Street_(Durham,_North_Carolina)"},
+        {"type": "Wikipedia", "label": "William Gaston Pearson", "url": "https://en.wikipedia.org/wiki/William_Gaston_Pearson"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "royal-knights-of-king-david": {
+      "status_today": "809 Fayetteville St. fraternal & office building led by W. G. Pearson; demolished during Urban Renewal.",
+      "links": [
+        {"type": "Wikipedia", "label": "William Gaston Pearson", "url": "https://en.wikipedia.org/wiki/William_Gaston_Pearson"},
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "biltmore-hotel": {
+      "status_today": "Premier Jim Crow-era Black hotel & drug store on E. Pettigrew St. near Union Station; demolished during Urban Renewal.",
+      "links": [
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"},
+        {"type": "Local History", "label": "Museum of Durham History", "url": "https://www.museumofdurhamhistory.org/"}
+      ]
+    },
+    "biltmore-drug-store": {
+      "status_today": "Ground-floor pharmacy inside the Biltmore Hotel on E. Pettigrew St.; demolished during Urban Renewal.",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"},
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"}
+      ]
+    },
+    "pearsontown-school": {
+      "status_today": "Historic Black elementary school along Fayetteville Rd. south of NCCU; Pearsontown Elementary continues operating today.",
+      "links": [
+        {"type": "Wikipedia", "label": "William Gaston Pearson", "url": "https://en.wikipedia.org/wiki/William_Gaston_Pearson"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "w-g-pearson-school": {
+      "status_today": "Named for educator & businessman William Gaston Pearson; historic building on E. Umstead St. still stands in Hayti.",
+      "links": [
+        {"type": "Wikipedia", "label": "William Gaston Pearson", "url": "https://en.wikipedia.org/wiki/William_Gaston_Pearson"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "walltown-school": {
+      "status_today": "Neighborhood school anchor of historic Walltown (NW Durham).",
+      "links": [
+        {"type": "Wikipedia", "label": "Walltown, Durham", "url": "https://en.wikipedia.org/wiki/Walltown_(Durham,_North_Carolina)"},
+        {"type": "Open Durham", "label": "Open Durham: Walltown", "url": "https://www.opendurham.org/category/neighborhood/walltown"}
+      ]
+    },
+    "walltown-community-center": {
+      "status_today": "Civic hub in historic Walltown (NW Durham); Walltown Park Recreation Center continues serving the neighborhood.",
+      "links": [
+        {"type": "Wikipedia", "label": "Walltown, Durham", "url": "https://en.wikipedia.org/wiki/Walltown_(Durham,_North_Carolina)"},
+        {"type": "Open Durham", "label": "Open Durham: Walltown", "url": "https://www.opendurham.org/category/neighborhood/walltown"}
+      ]
+    },
+    "hickstown-school": {
+      "status_today": "Historic school serving the Hickstown / Crest Street Black community west of Duke, later displaced by NC-147.",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: Crest Street", "url": "https://www.opendurham.org/category/neighborhood/crest-street"},
+        {"type": "Local History", "label": "Museum of Durham History", "url": "https://www.museumofdurhamhistory.org/"}
+      ]
+    },
+    "first-calvary-baptist-church": {
+      "status_today": "Historic West End / Lyon Park congregation on Morehead Ave., continuing in Durham today.",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: West End", "url": "https://www.opendurham.org/category/neighborhood/west-end"},
+        {"type": "Open Durham", "label": "Open Durham: Lyon Park", "url": "https://www.opendurham.org/category/neighborhood/lyon-park"}
+      ]
+    },
+    "east-end-barber-shop": {
+      "status_today": "Long-running Dowd St. anchor in East End / Albright, blocks from the 1957 Royal Ice Cream Sit-In site (Marker G-123).",
+      "marker": "Near NC Highway Marker G-123 (Royal Ice Cream Sit-In)",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: East End", "url": "https://www.opendurham.org/category/neighborhood/east-end"},
+        {"type": "NC Highway Marker", "label": "Marker G-123 (Royal Ice Cream Sit-In)", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-123"},
+        {"type": "Wikipedia", "label": "Royal Ice Cream sit-in", "url": "https://en.wikipedia.org/wiki/Royal_Ice_Cream_sit-in"}
+      ]
+    },
+    "hayti-drug-store": {
+      "status_today": "618 Fayetteville St. Hayti commercial block demolished during NC-147 Urban Renewal.",
+      "links": [
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "bull-city-drug-store": {
+      "status_today": "610 Fayetteville St. Hayti commercial block demolished during NC-147 Urban Renewal.",
+      "links": [
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "service-printing": {
+      "status_today": "608 Fayetteville St. Black-owned printer in Hayti; northern commercial block later cleared during Urban Renewal.",
+      "links": [
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "southern-fidelity-mutual-insurance": {
+      "status_today": "Part of Durham's interlocking Black insurance network bridging Parrish St. and Fayetteville St.",
+      "links": [
+        {"type": "Wikipedia", "label": "Black Wall Street (Durham)", "url": "https://en.wikipedia.org/wiki/Black_Wall_Street_(Durham,_North_Carolina)"},
+        {"type": "NC Highway Marker", "label": "Marker G-116 (Black Wall Street)", "url": "https://www.dncr.nc.gov/search/ncdncr?keys=G-116"}
+      ]
+    },
+    "mutual-building-loan-association": {
+      "status_today": "Black home-financing institution in Hayti supporting Durham's high Black homeownership growth (1936–1950).",
+      "links": [
+        {"type": "Wikipedia", "label": "Black Wall Street (Durham)", "url": "https://en.wikipedia.org/wiki/Black_Wall_Street_(Durham,_North_Carolina)"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "peoples-building-loan-association": {
+      "status_today": "700 Fayetteville St. building & loan association in Hayti; northern block cleared during Urban Renewal.",
+      "links": [
+        {"type": "Wikipedia", "label": "Hayti, Durham", "url": "https://en.wikipedia.org/wiki/Hayti,_Durham,_North_Carolina"},
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"}
+      ]
+    },
+    "st-titus-episcopal-church": {
+      "status_today": "Historic Black Episcopal congregation along Fayetteville St. near Lincoln Hospital & NCCU; active congregation today.",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"},
+        {"type": "Local History", "label": "Hayti Heritage Center", "url": "https://www.hayti.org/"}
+      ]
+    },
+    "scarborough-hargett-funeral": {
+      "status_today": "Long-standing Black-owned Durham funeral home (founded 1909) featured across nearly 100 local Carolina Times issues; active today.",
+      "links": [
+        {"type": "Open Durham", "label": "Open Durham: Hayti", "url": "https://www.opendurham.org/category/neighborhood/hayti"},
+        {"type": "Local History", "label": "Museum of Durham History", "url": "https://www.museumofdurhamhistory.org/"}
+      ]
+    }
+  }
+}
