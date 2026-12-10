@@ -55,13 +55,14 @@ input[type=search]{width:100%;box-sizing:border-box;padding:7px;font:inherit;mar
 <header>
 <h1>Black Durham, 1919–1950: homes, homeownership, businesses &amp; institutions</h1>
 <p id="years" role="group" aria-label="Directory year"><b>Year:</b>
-  <span style="margin-left:14px;display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;vertical-align:middle">
-    <label style="cursor:pointer;font-weight:bold;color:#7f1010"><input type="checkbox" id="sanborn-on" style="accent-color:#7f1010;vertical-align:middle"> 1950 Sanborn Map</label>
-    <input type="range" id="sanborn-op" min="20" max="100" value="88" title="Sanborn map opacity" style="width:78px;accent-color:#7f1010;vertical-align:middle">
-    <small class="mute">(<a href="https://www.loc.gov/item/sanborn06400_010/" target="_blank" rel="noopener">LOC 1950</a> · <a href="https://www.loc.gov/item/sanborn06400_009/" target="_blank" rel="noopener">1937</a> · <a href="https://www.loc.gov/item/sanborn06400_008/" target="_blank" rel="noopener">1913</a>)</small>
+  <span id="basemaps" style="margin-left:14px;display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;vertical-align:middle">
+    <b>Today’s map:</b>
+    <button type="button" data-base="osm" aria-pressed="true">Modern Streets</button>
+    <button type="button" data-base="aerial" aria-pressed="false">Satellite (Aerial)</button>
+    <button type="button" data-base="topo" aria-pressed="false">USGS Topo</button>
   </span>
 </p>
-<p class="mute"><b>What you’re looking at:</b> Every colored line is one city block from Hill’s Durham City Directories (1919–1950), shaded by how many residents were marked Black; every black dot (●) is a Black business, church, school, or office. Click any line or dot to inspect it, or switch years and overlays above. <a href="hayti-corridor.html">Walk 18 corridors building-by-building on the 1950 Sanborn map →</a></p>
+<p class="mute"><b>What you’re looking at:</b> Every colored line is one city block from Hill’s Durham City Directories (1919–1950) placed onto <b>today’s modern Durham map</b>, shaded by how many residents were marked Black; every black dot (●) is a Black business, church, school, or office. Compare historic Black Durham directly against today’s streets and NC-147 — or <a href="hayti-corridor.html">switch to <b>Hayti &amp; Corridors</b> for the historical 1950 Sanborn map →</a></p>
 <details><summary><b>Why the map looks this way (and why Hayti has gaps)</b></summary>
 <p>Each directory’s Street Guide lists residents street by street between cross streets, marking Black residents with <code>*</code> in 1919–20 and <code>(c)</code> from 1930 through 1950 (plus a homeowner symbol <code>©</code> from 1936–37 onward). Each block is colored by the share of its home listings marked colored.</p>
 <p>Blocks are anchored to <b>today’s Durham street grid</b> (US Census TIGER/Line 2024 roads and address ranges) plus 12 recovered historic Hayti traces and 5 renamed streets. Because 1960s–70s Hayti Urban Renewal and the Durham Freeway (NC-147) erased or severed major Black streets — including <b>Pine, Glenn, East Proctor, Matthews, Carrington, Whitted, Mobile Avenue, Ramsey, Smith, and Pickett</b> — Black homes still fall off today’s map at a higher rate than unmarked homes. That gap is a historical finding, not an omission; see the <b>Not on map</b> tab. <i>Drafted by AI, unchecked by a historian.</i></p></details>
@@ -135,8 +136,8 @@ tabs['Start here'] = () => {
   add(panel, 'h3', 'Try messing with the map');
   const tb = add(panel, 'div', null, 'trybar');
   const mkTry = (label, fn) => { const b = add(tb, 'button', label, 'trybtn'); b.type = 'button'; b.onclick = fn; };
-  mkTry('1950 Sanborn over Hayti', () => { setYear('1950'); focusSanborn(35.9866, -78.8980, 17); });
-  mkTry('Zoom to Black Wall St', () => { focusSanborn(35.9958, -78.9008, 18); });
+  mkTry('See Hayti on today’s satellite', () => { setYear('1950'); focusToday(35.9866, -78.8980, 17, 'aerial'); });
+  mkTry('Black Wall St on today’s streets', () => { focusToday(35.9958, -78.9008, 18, 'osm'); });
   mkTry('Search businesses', () => show('Businesses & institutions'));
   mkTry('See erased streets', () => show('Not on map'));
 
@@ -144,10 +145,10 @@ tabs['Start here'] = () => {
   const ol = add(panel, 'ol', null, 'guide-list');
   const steps = [
     ['Switch years at the top (1919-20 → 1950): ', 'Compare how Black neighborhoods grew across Hayti, East End, West End, Walltown, Hickstown, and College Heights — and watch Black homeownership (©) rise from 1936–37 to 1950.'],
-    ['Click any colored street block: ', 'Opens that block’s resident count, share marked colored, homeowner (©) count, businesses on the block, and a one-click button to inspect the houses on the 1950 Sanborn map.'],
+    ['Compare directly to today’s Durham: ', 'Switch between Modern Streets, Satellite (Aerial), and USGS Topo at the top to see how historic blocks line up with today’s NC-147 Durham Freeway, Duke, NCCU, and modern streets.'],
+    ['Click any colored street block: ', 'Opens that block’s resident count, share marked colored, homeowner (©) count, businesses on the block, and a one-click button to zoom in on what stands there today.'],
     ['Click any black dot (●): ', 'Opens that business or institution’s short history, directory listings, Carolina Times mentions, and links to NC Highway Markers, Wikipedia, and Open Durham.'],
-    ['Turn on the 1950 Sanborn Map: ', 'Check “1950 Sanborn Map” at the top and slide the opacity bar to compare 1950 building footprints directly under today’s streets and NC-147.'],
-    ['Swap basemaps & toggle layers: ', 'Hover or click the stacked-layers icon in the top-right corner of the map to switch between USGS Topo, USGS Aerial (satellite), and OpenStreetMap, or turn blocks and dots on/off.'],
+    ['Toggle map layers: ', 'Hover or click the stacked-layers icon in the top-right corner of the map to turn blocks, one-corner rings, or business dots on and off.'],
     ['Jump by neighborhood or search: ', 'Use the “Jump to neighborhood” pills above the map, or open “Businesses & institutions” in this panel to search by name or street.'],
   ];
   for (const [b, rest] of steps) {
@@ -156,7 +157,7 @@ tabs['Start here'] = () => {
     li.append(rest);
   }
   const p = add(panel, 'p', null, 'mute');
-  p.innerHTML = 'Want to walk individual street numbers? Open <a href="hayti-corridor.html">Hayti &amp; Corridors</a> (18 streets house-by-house over the 1950 Sanborn map) or see full statistics in the <b>Numbers</b> tab. <i>Drafted by AI, unchecked by a historian.</i>';
+  p.innerHTML = 'Want to see the <b>historical 1950 Sanborn fire insurance map</b> with house-by-house lots? Open <a href="hayti-corridor.html">Hayti &amp; Corridors →</a> (or view full statistics in the <b>Numbers</b> tab). <i>Drafted by AI, unchecked by a historian.</i>';
 };
 
 tabs['Numbers'] = () => {
@@ -202,10 +203,10 @@ function openBody(b) {
     else if (b.status === 'block drawn (address range)') add(panel, 'p', 'Placed via TIGER/Line 2024 house-number range along today’s street.', 'mute');
     if (b.pts && b.pts.length) {
       const sp = add(panel, 'p');
-      const sb = add(sp, 'button', 'View this address on 1950 Sanborn Map (zoom 19) →', 'link');
+      const sb = add(sp, 'button', 'See what’s here today (Satellite zoom 18) →', 'link');
       sb.onclick = () => {
         const a = b.pts[0], z = b.pts[1] || b.pts[0];
-        focusSanborn((a[0] + z[0]) / 2, (a[1] + z[1]) / 2, 19);
+        focusToday((a[0] + z[0]) / 2, (a[1] + z[1]) / 2, 18, 'aerial');
       };
     }
     const f = b.file ? D.files[b.file] : null;
@@ -257,10 +258,10 @@ function openSegment(s) {
     add(panel, 'p', `Placement: ${s.status}`, 'mute');
     if (s.pts && s.pts.length) {
       const sp = add(panel, 'p');
-      const sb = add(sp, 'button', 'Inspect houses on 1950 Sanborn Map (zoom 18) →', 'link');
+      const sb = add(sp, 'button', 'See what’s on this block today (Satellite zoom 18) →', 'link');
       sb.onclick = () => {
         const a = s.pts[0], z = s.pts[s.pts.length - 1];
-        focusSanborn((a[0] + z[0]) / 2, (a[1] + z[1]) / 2, 18);
+        focusToday((a[0] + z[0]) / 2, (a[1] + z[1]) / 2, 18, 'aerial');
       };
     }
     const here = Y.bodies.filter(b => b.block === s.block);
@@ -329,28 +330,34 @@ for (const name of Object.keys(tabs)) {
   b.onclick = () => show(name);
 }
 
-const SANBORN_1950_URL = 'https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn06400_010-main-2024-04-06__kFOrON.tif';
-const map = L.map('map', {maxZoom: 20, preferCanvas: true}).setView([35.990, -78.898], 14);
-const osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 20, maxNativeZoom: 19, attribution: '© OpenStreetMap contributors'});
-const usgs = n => L.tileLayer(`https://basemap.nationalmap.gov/arcgis/rest/services/${n}/MapServer/tile/{z}/{y}/{x}`, {maxZoom: 20, maxNativeZoom: 16, attribution: 'USGS The National Map · Roads: US Census TIGER/Line 2024'});
-const sanborn1950 = L.tileLayer(SANBORN_1950_URL, {maxZoom: 20, maxNativeZoom: 20, minZoom: 10, opacity: 0.88, attribution: '<a href="https://oldinsurancemaps.net/viewer/durham-nc/" target="_blank">OldInsuranceMaps.net</a> · <a href="https://www.loc.gov/item/sanborn06400_010/" target="_blank">1950 Sanborn (LOC Public Domain)</a>'});
-const base = usgs('USGSTopo').addTo(map);
+const map = L.map('map', {maxZoom: 19, preferCanvas: true}).setView([35.990, -78.898], 14);
+const osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, maxNativeZoom: 19, attribution: '© OpenStreetMap contributors · Streets: US Census TIGER/Line 2024'});
+const usgs = n => L.tileLayer(`https://basemap.nationalmap.gov/arcgis/rest/services/${n}/MapServer/tile/{z}/{y}/{x}`, {maxZoom: 19, maxNativeZoom: 16, attribution: 'USGS The National Map · Roads: US Census TIGER/Line 2024'});
+const aerial = usgs('USGSImageryTopo'), topo = usgs('USGSTopo');
+const baseLayers = { osm, aerial, topo };
+osm.addTo(map);
 const homes = L.layerGroup().addTo(map), corners = L.layerGroup().addTo(map), dots = L.layerGroup().addTo(map);
-L.control.layers({'USGS Topo': base, 'USGS Aerial': usgs('USGSImageryTopo'), 'OpenStreetMap': osm},
-  {'1950 Sanborn Map (LOC)': sanborn1950, 'Homes by block': homes, 'One-corner blocks': corners, 'Black businesses & institutions': dots}, {collapsed: true}).addTo(map);
+L.control.layers({'Modern Streets (OSM)': osm, 'Satellite (USGS Aerial)': aerial, 'USGS Topo': topo},
+  {'Homes by block': homes, 'One-corner blocks': corners, 'Black businesses & institutions': dots}, {collapsed: true}).addTo(map);
 
-const sbCheck = document.getElementById('sanborn-on'), sbOp = document.getElementById('sanborn-op');
-function setSanborn(on) {
-  sbCheck.checked = !!on;
-  if (on) { if (!map.hasLayer(sanborn1950)) sanborn1950.addTo(map); }
-  else { if (map.hasLayer(sanborn1950)) map.removeLayer(sanborn1950); }
+function setBasemap(key) {
+  for (const [k, lyr] of Object.entries(baseLayers)) {
+    if (k === key) { if (!map.hasLayer(lyr)) lyr.addTo(map); }
+    else { if (map.hasLayer(lyr)) map.removeLayer(lyr); }
+  }
+  for (const b of document.querySelectorAll('#basemaps button')) {
+    b.setAttribute('aria-pressed', b.dataset.base === key);
+  }
 }
-sbCheck.onchange = () => setSanborn(sbCheck.checked);
-sbOp.oninput = () => sanborn1950.setOpacity(Number(sbOp.value) / 100);
-map.on('overlayadd', e => { if (e.layer === sanborn1950) sbCheck.checked = true; });
-map.on('overlayremove', e => { if (e.layer === sanborn1950) sbCheck.checked = false; });
-function focusSanborn(lat, lon, z) {
-  setSanborn(true);
+for (const b of document.querySelectorAll('#basemaps button')) {
+  b.onclick = () => setBasemap(b.dataset.base);
+}
+map.on('baselayerchange', e => {
+  const key = e.layer === aerial ? 'aerial' : (e.layer === topo ? 'topo' : 'osm');
+  for (const b of document.querySelectorAll('#basemaps button')) b.setAttribute('aria-pressed', b.dataset.base === key);
+});
+function focusToday(lat, lon, z, baseKey) {
+  if (baseKey) setBasemap(baseKey);
   map.setView([lat, lon], z || 18);
 }
 
@@ -387,7 +394,7 @@ function drawYear() {
 
 function setYear(y) {
   year = y; Y = D.years[y];
-  for (const b of document.querySelectorAll('#years button')) b.setAttribute('aria-pressed', b.textContent === y);
+  for (const b of document.querySelectorAll('#years > button')) b.setAttribute('aria-pressed', b.textContent === y);
   gapText(); drawYear(); show(tabs[activeTab] ? activeTab : 'Start here');
 }
 const ybar = document.getElementById('years');
