@@ -115,7 +115,7 @@ const Y0=1918,Y1=1978,SPAN=Y1-Y0;
 const pct=y=>((y-Y0)/SPAN*100).toFixed(2);
 const dirYearNum=y=>y==="1919-20"?1919:y==="1936-37"?1937:+String(y).slice(0,4);
 const view=document.getElementById("view");
-const reg={q:"",kind:"All",sort:"stories",from:"all",noisy:false};
+const reg={q:new URLSearchParams(location.search).get("q") || "",kind:"All",sort:"stories",from:"all",noisy:false};
 const fst={src:{t:true,d:true,o:true},q:"",shown:200};
 let ro=null;
 function hi(snip,ph){
@@ -197,7 +197,14 @@ function register(){
    <div class="reg-head"><span>Institution</span><div class="axis h-strip">${ax}</div><span class="num">Mentions</span><span class="num h-dir">Dir. yrs</span><span></span></div>
    ${rows||`<div class="empty">No institution matches.</div>`}`;
   const rq=document.getElementById("rq");
-  rq.addEventListener("input",e=>{reg.q=e.target.value;const p=e.target.selectionStart;register();const n=document.getElementById("rq");n.focus();n.setSelectionRange(p,p)});
+  rq.addEventListener("input",e=>{reg.q=e.target.value;
+    if (location.protocol !== "file:") {
+      const url = new URL(location.href);
+      if (reg.q) url.searchParams.set("q", reg.q);
+      else url.searchParams.delete("q");
+      window.history.replaceState(window.history.state, "", url);
+    }
+    const p=e.target.selectionStart;register();const n=document.getElementById("rq");n.focus();n.setSelectionRange(p,p)});
   document.getElementById("rk").addEventListener("change",e=>{reg.kind=e.target.value;register()});
   document.getElementById("rf").addEventListener("change",e=>{reg.from=e.target.value;register()});
   document.getElementById("rs").addEventListener("change",e=>{reg.sort=e.target.value;register()});

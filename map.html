@@ -427,6 +427,12 @@ function drawYear() {
   }
 }
 
+function rememberView(key, value) {
+  const url = new URL(location.href);
+  if (value) url.searchParams.set(key, value);
+  else url.searchParams.delete(key);
+  history.replaceState(history.state, '', url);
+}
 function setYear(y) {
   year = y; Y = D.years[y];
   for (const b of document.querySelectorAll('#years > button')) b.setAttribute('aria-pressed', b.textContent === y);
@@ -437,18 +443,19 @@ const firstSpan = ybar.querySelector('span');
 for (const y of YEAR_ORDER) {
   if (!D.years[y]) continue;
   const b = el('button', y);
-  b.type = 'button'; b.onclick = () => setYear(y);
+  b.type = 'button'; b.onclick = () => { setYear(y); rememberView('year', y); };
   ybar.insertBefore(b, firstSpan);
 }
 const nbbar = document.getElementById('nbbar');
-document.getElementById('nb-all').onclick = () => map.setView([35.990, -78.898], 14);
+document.getElementById('nb-all').onclick = () => { map.setView([35.990, -78.898], 14); rememberView('focus', ''); };
 for (const nb of (D.neighborhoods || [])) {
   const b = el('button', nb.name);
   b.type = 'button';
-  b.onclick = () => map.setView([nb.lat, nb.lon], nb.zoom || 15);
+  b.onclick = () => { map.setView([nb.lat, nb.lon], nb.zoom || 15); rememberView('focus', nb.id); };
   nbbar.append(b);
 }
-setYear('1940');
+const requestedYear = new URLSearchParams(location.search).get('year');
+setYear(YEAR_ORDER.includes(requestedYear) ? requestedYear : '1940');
 const focusParam = new URLSearchParams(location.search).get('focus');
 if (focusParam && D.neighborhoods) {
   const hit = D.neighborhoods.find(x => x.id === focusParam);
