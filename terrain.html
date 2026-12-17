@@ -167,8 +167,9 @@
       background: rgba(244,242,237,0.75); padding: 4px 10px; border-radius: 999px;
       border: 1px solid rgba(28,27,25,0.1);
     }
-    #site-back a { color: #1c1a17; text-decoration: none; }
-    #site-back a:hover { color: #7f1010; text-decoration: underline; }
+    #site-back {background:#121112;max-width:calc(100vw - 65px);overflow-x:auto;white-space:nowrap;color:#fffaf2;padding:8px 12px}
+    #site-back a { color: #faf7f1; text-decoration: none; }
+    #site-back a:hover { color: #fffaf2; text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -209,7 +210,7 @@
         <p>
           10 × 10 km terrain model centered on Hayti, Parrish Street ("Black Wall Street"), and Durham’s Piedmont ridge
           (35.990°N, 78.898°W; bare-earth relief 79–141 m), sculpted at 3.5× vertical exaggeration from USGS 3DEP LiDAR.
-          The 24 pins are Black Durham institution files from Hill’s Durham City Directories (1919–1950) placed along US Census TIGER/Line 2024 street ranges. Drafted by AI, unchecked.
+          The pins are Black Durham institution files from Hill’s Durham City Directories (1919–1950) placed along US Census TIGER/Line 2024 street ranges. Drafted by AI, unchecked.
         </p>
         <p style="font-size:11.5px; color:var(--muted);">
           <strong>Maps &amp; Elevation:</strong> Public-domain data from U.S. Geological Survey (USGS) — 1:24,000 Topographic Quadrangle, US Topo (2026), and 3DEP Bare-Earth LiDAR (17 U.S.C. § 105).
@@ -743,6 +744,6 @@ uniform float uBlend;`
       console.error(err);
     });
   </script>
-  <div id="site-back"><a href="index.html">← Black Durham home</a> · <a href="map.html">Map</a> · <a href="hayti-corridor.html">Hayti &amp; Corridors</a> · <a href="institutions.html">Institution files</a> · <a href="threads.html">Threads</a> · <a href="notebook.html">Notebook</a></div>
+  <div id="site-back"><a href="index.html">← Black Durham</a> · <a href="index.html#archive">Search</a> · <a href="map.html">Map</a> · <a href="hayti-corridor.html">Hayti &amp; Corridors</a> · <a href="institutions.html">Institution files</a> · <a href="threads.html">Threads</a> · <a href="notebook.html">Notebook</a></div>
 </body>
 </html>
