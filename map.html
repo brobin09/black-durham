@@ -757,10 +757,18 @@ header h1{color:#121112}
 #years button,#yrbtns button{border-color:#78364a;color:#78364a;padding:7px 10px;margin:2px;border-radius:2px}
 #years button[aria-pressed=true],#yrbtns button[aria-pressed=true]{background:#121112;color:#fff}
 @media(max-width:760px){.sitebar nav{padding:0 12px;gap:0 16px}header label{white-space:normal}header .controls{gap:6px}header:has(#yrbtns){max-height:40vh;overflow:auto;padding:10px}header h1{font-size:19px}}
-</style></head><body>
-<div class="sitebar"><nav aria-label="Site"><a href="index.html" title="Exhibition home">Black <i>Durham</i></a><a href="index.html#archive">Search</a><a href="map.html" aria-current="page">Map</a><a href="hayti-corridor.html">Hayti & Corridors</a><a href="institutions.html">Institution Files</a><a href="threads.html">Threads</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D</a><a href="updates.html">Updates</a><a class="badge" href="https://github.com/brobin09/black-durham/issues/new" target="_blank" rel="noopener">Send a correction</a></nav></div>
-<header>
-<h1>Durham by block · 1919–1965</h1>
+</style><link rel="stylesheet" href="exhibition.css"></head><body class="atlas"><div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Durham</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map.html" aria-current="page">Block map</a><a href="hayti-corridor.html">Street walks</a><a href="institutions.html">Institutions</a><a href="threads.html">Stories</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D terrain</a><a href="updates.html">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
+<script>
+(()=>{
+ const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
+ function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+ btn.onclick=()=>toggle(!links.classList.contains('open'));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
+})();
+</script>
+
+<div class="atlashead"><h1>Durham by <i>block</i></h1><span class="kicker">City directories &nbsp; / &nbsp; 1919–1965</span><button type="button" id="fold" aria-expanded="true" aria-controls="options">Hide controls</button></div><header id="options">
 <p id="years" role="group" aria-label="Directory year"><b>Year:</b>
   <span id="basemaps" style="margin-left:14px;display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;vertical-align:middle">
     <b>Today’s map:</b>
@@ -769,12 +777,12 @@ header h1{color:#121112}
     <button type="button" data-base="topo" aria-pressed="false">USGS Topo</button>
   </span>
 </p>
-<p class="mute"><b>What you’re looking at:</b> Every colored line is one city block from Hill’s Durham City Directories (1919–1950) placed onto <b>today’s modern Durham map</b>, shaded by how many residents were marked Black; every black dot (●) is a Black business, church, school, or office. Compare historic Black Durham directly against today’s streets and NC-147 — or <a href="hayti-corridor.html">switch to <b>Hayti &amp; Corridors</b> for the historical 1950 Sanborn map →</a></p>
-<details><summary><b>Why the map looks this way (and why Hayti has gaps)</b></summary>
+<div class="nbbar" id="nbbar"><b>Neighborhood</b> <button type="button" id="nb-all">All Durham</button></div><p class="mute">Each line represents a directory block. After 1950, Hill’s stopped printing racial markers. Check the key for the selected year or <a href="hayti-corridor.html">walk the Sanborn map</a>.</p>
+<details><summary><b>Why parts of Hayti are missing</b></summary>
 <p>Each directory’s Street Guide lists residents street by street between cross streets, marking Black residents with <code>*</code> in 1919–20 and <code>(c)</code> from 1930 through 1950 (plus a homeowner symbol <code>©</code> from 1936–37 onward). Each block is colored by the share of its home listings marked colored.</p>
 <p>Blocks are anchored to <b>today’s Durham street grid</b> (US Census TIGER/Line 2024 roads and address ranges) plus 12 recovered historic Hayti traces and 5 renamed streets. Because 1960s–70s Hayti Urban Renewal and the Durham Freeway (NC-147) erased or severed major Black streets — including <b>Pine, Glenn, East Proctor, Matthews, Carrington, Whitted, Mobile Avenue, Ramsey, Smith, and Pickett</b> — Black homes still fall off today’s map at a higher rate than unmarked homes. That gap is a historical finding, not an omission; see the <b>Not on map</b> tab. <i>Drafted by AI, unchecked by a historian.</i></p></details>
 <p class="gap" id="gap"></p>
-<div class="nbbar" id="nbbar"><b>Jump to neighborhood:</b> <button type="button" id="nb-all">All Durham</button></div>
+
 <p class="key" id="mapkey">
 <span><i class="sw" style="background:#7f1010"></i>75%+ marked colored</span>
 <span><i class="sw" style="background:#e8782a"></i>26–74%</span>
@@ -785,6 +793,17 @@ header h1{color:#121112}
 <span>● Black business/institution (tap)</span>
 </p>
 </header>
+<script>
+(()=>{
+ const fold=document.getElementById('fold'),options=document.getElementById('options');
+ fold.onclick=()=>{
+  options.hidden=!options.hidden;
+  fold.textContent=options.hidden?'Show controls':'Hide controls';
+  fold.setAttribute('aria-expanded',!options.hidden);
+  window.dispatchEvent(new Event('resize'));
+ };
+})();
+</script>
 <main>
 <div id="map"></div>
 <aside><div id="nav"></div><div id="panel"></div></aside>
@@ -1155,16 +1174,23 @@ for (const y of YEAR_ORDER) {
   ybar.insertBefore(b, firstSpan);
 }
 const nbbar = document.getElementById('nbbar');
-document.getElementById('nb-all').onclick = () => { map.setView([35.990, -78.898], 14); rememberView('focus', ''); };
+function selectNeighborhood(button){
+ for(const item of nbbar.querySelectorAll('button')) item.setAttribute('aria-pressed',item===button);
+}
+document.getElementById('nb-all').onclick = () => { selectNeighborhood(document.getElementById('nb-all')); map.setView([35.990, -78.898], 14); rememberView('focus', ''); };
 for (const nb of (D.neighborhoods || [])) {
   const b = el('button', nb.name);
   b.type = 'button';
-  b.onclick = () => { map.setView([nb.lat, nb.lon], nb.zoom || 15); rememberView('focus', nb.id); };
+  b.dataset.place=nb.id;
+  b.onclick = () => { selectNeighborhood(b); map.setView([nb.lat, nb.lon], nb.zoom || 15); rememberView('focus', nb.id); };
   nbbar.append(b);
 }
 const requestedYear = new URLSearchParams(location.search).get('year');
 setYear(YEAR_ORDER.includes(requestedYear) ? requestedYear : '1940');
 const focusParam = new URLSearchParams(location.search).get('focus');
+const selectedPlace=Array.from(nbbar.querySelectorAll('[data-place]')).find(b=>b.dataset.place===focusParam);
+selectNeighborhood(selectedPlace||document.getElementById('nb-all'));
+if(selectedPlace)nbbar.scrollLeft=selectedPlace.offsetLeft-nbbar.offsetLeft;
 if (focusParam && D.neighborhoods) {
   const hit = D.neighborhoods.find(x => x.id === focusParam);
   if (hit) map.setView([hit.lat, hit.lon], hit.zoom || 15);

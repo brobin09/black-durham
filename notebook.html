@@ -43,16 +43,23 @@ header h1{color:#121112}
 #years button,#yrbtns button{border-color:#78364a;color:#78364a;padding:7px 10px;margin:2px;border-radius:2px}
 #years button[aria-pressed=true],#yrbtns button[aria-pressed=true]{background:#121112;color:#fff}
 @media(max-width:760px){.sitebar nav{padding:0 12px;gap:0 16px}header label{white-space:normal}header .controls{gap:6px}header:has(#yrbtns){max-height:40vh;overflow:auto;padding:10px}header h1{font-size:19px}}
-</style></head><body>
-<div class="sitebar"><nav aria-label="Site"><a href="index.html" title="Exhibition home">Black <i>Durham</i></a><a href="index.html#archive">Search</a><a href="map.html">Map</a><a href="hayti-corridor.html">Hayti & Corridors</a><a href="institutions.html">Institution Files</a><a href="threads.html">Threads</a><a href="notebook.html" aria-current="page">Notebook</a><a href="terrain.html">3D</a><a href="updates.html">Updates</a><a class="badge" href="https://github.com/brobin09/black-durham/issues/new" target="_blank" rel="noopener">Send a correction</a></nav></div>
-<main>
-<h1>Historian Commentary Notebook</h1>
-<p class="intro">Record your own historical commentary, facsimile page verifications, and thread joins as you move from a place on the <a href="map.html">Map</a> or <a href="hayti-corridor.html">Hayti Corridor</a> to an <a href="institutions.html">Institution File</a> and <i>Carolina Times</i> page. Notes save automatically in your browser (local only, never uploaded) and export cleanly to Markdown.</p>
+</style><link rel="stylesheet" href="exhibition.css"></head><body class="reading"><div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Durham</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map.html">Block map</a><a href="hayti-corridor.html">Street walks</a><a href="institutions.html">Institutions</a><a href="threads.html">Stories</a><a href="notebook.html" aria-current="page">Notebook</a><a href="terrain.html">3D terrain</a><a href="updates.html">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
+<script>
+(()=>{
+ const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
+ function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+ btn.onclick=()=>toggle(!links.classList.contains('open'));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
+})();
+</script>
+
+<div class="opening"><div class="open-inner"><div><div class="kicker">Research room &nbsp; / &nbsp; Personal collection</div><h1>Research <i>notebook</i></h1><p>Keep a record of the addresses, names and questions you find. Notes stay in this browser. Export a copy before clearing your browsing data.</p></div><div class="folio"><strong id="total">–</strong>Saved notes</div></div></div><main><h2>New note</h2>
 
 <section class="composer">
   <div class="grid">
     <div><label for="ntitle">Title / Topic</label><input id="ntitle" placeholder="e.g. Fayetteville St 600 block — White Rock &amp; Carolina Times"></div>
-    <div><label for="nstatus">Epistemic Status</label>
+    <div><label for="nstatus">Verification status</label>
       <select id="nstatus">
         <option value="Checked Finding">Checked Finding (verified on page image)</option>
         <option value="Provisional Pattern">Provisional Pattern</option>
@@ -60,10 +67,10 @@ header h1{color:#121112}
       </select>
     </div>
     <div><label for="nplace">Place / Street / Institution</label><input id="nplace" placeholder="e.g. 612½ Fayetteville St · The Carolina Times"></div>
-    <div><label for="nsrc">Source Citation (Directory PDF p. / Carolina Times date)</label><input id="nsrc" placeholder="e.g. 1930 Hill's Directory PDF p. 713; CT 1940-06-08 p. 1"></div>
+    <div><label for="nsrc">Source and page or issue date</label><input id="nsrc" placeholder="e.g. 1930 Hill's Directory PDF p. 713; CT 1940-06-08 p. 1"></div>
   </div>
-  <label for="nbody">Historical Commentary</label>
-  <textarea id="nbody" placeholder="Write your close reading, interpretive note, or rule check here..."></textarea>
+  <label for="nbody">Research notes</label>
+  <textarea id="nbody" placeholder="What did you find? What still needs checking?"></textarea>
   <div class="actions">
     <button type="button" id="btn-save">Save Note</button>
     <button type="button" class="sec" id="btn-export-md">Export Markdown (.md)</button>
@@ -71,7 +78,7 @@ header h1{color:#121112}
   </div>
 </section>
 
-<section id="notes-list"></section>
+<h2>Saved notes</h2><section id="notes-list"></section>
 </main>
 <script>
 const KEY = 'black_durham_historian_notebook_v1';
@@ -106,6 +113,7 @@ let notes = loadNotes();
 const list = document.getElementById('notes-list');
 
 function render() {
+  document.getElementById('total').textContent=String(notes.length).padStart(2,'0');
   list.innerHTML = '';
   if (!notes.length) { list.innerHTML = '<p style="color:#625c52">No notes yet.</p>'; return; }
   for (const n of notes) {
@@ -163,4 +171,4 @@ document.getElementById('btn-export-json').onclick = () => {
   download('black_durham_notebook.json', JSON.stringify(notes, null, 2), 'application/json');
 };
 render();
-</script></body></html>
+</script><div class="endnav"><a href="index.html">← Exhibition home</a><a href="https://github.com/brobin09/black-durham/issues/new">Send a correction ↗</a><a href="#">Back to top ↑</a></div></body></html>

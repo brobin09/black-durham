@@ -171,19 +171,23 @@
     #site-back a { color: #faf7f1; text-decoration: none; }
     #site-back a:hover { color: #fffaf2; text-decoration: underline; }
   </style>
-</head>
-<body>
-  <div id="loading">Sculpting Black Durham…</div>
+<link rel="stylesheet" href="exhibition.css"></head>
+<body class="sculpt"><div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Durham</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map.html">Block map</a><a href="hayti-corridor.html">Street walks</a><a href="institutions.html">Institutions</a><a href="threads.html">Stories</a><a href="notebook.html">Notebook</a><a href="terrain.html" aria-current="page">3D terrain</a><a href="updates.html">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
+<script>
+(()=>{
+ const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
+ function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+ btn.onclick=()=>toggle(!links.classList.contains('open'));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
+})();
+</script>
+  <div id="loading">Loading Durham’s landscape…</div>
   <div id="canvas-wrap"></div>
   <div id="tilt-shift-overlay"></div>
 
   <header class="topbar">
-    <div class="brand">
-      <span>PAPER TERRAIN</span>
-      <span class="sep">/</span>
-      <span>BLACK DURHAM</span>
-      <span class="era-badge">1919–1950</span>
-    </div>
+    <div class="brand">Durham <i>in 3D</i><span class="era-badge">USGS · 3DEP</span></div>
     <div class="top-actions">
       <button class="icon-btn" id="btn-audio" title="Soft jazz">♪</button>
       <button class="icon-btn" id="btn-settings" title="Display Settings">⚙</button>
@@ -210,7 +214,7 @@
         <p>
           10 × 10 km terrain model centered on Hayti, Parrish Street ("Black Wall Street"), and Durham’s Piedmont ridge
           (35.990°N, 78.898°W; bare-earth relief 79–141 m), sculpted at 3.5× vertical exaggeration from USGS 3DEP LiDAR.
-          The pins are Black Durham institution files from Hill’s Durham City Directories (1919–1950) placed along US Census TIGER/Line 2024 street ranges. Drafted by AI, unchecked.
+          The pins represent institutions from Hill’s Durham City Directories placed along US Census TIGER/Line 2024 street ranges. Drafted by AI, unchecked.
         </p>
         <p style="font-size:11.5px; color:var(--muted);">
           <strong>Maps &amp; Elevation:</strong> Public-domain data from U.S. Geological Survey (USGS) — 1:24,000 Topographic Quadrangle, US Topo (2026), and 3DEP Bare-Earth LiDAR (17 U.S.C. § 105).
@@ -233,7 +237,7 @@
         <span>1919</span><span>1930</span><span>1937</span><span>1940</span><span>1950</span><span>USGS QUAD</span><span>2026 TOPO</span>
       </div>
       <div class="scrubber-wrap">
-        <input type="range" id="era-slider" min="0" max="1" step="0.002" value="0" />
+        <input type="range" id="era-slider" aria-label="Blend historical and modern USGS maps" min="0" max="1" step="0.002" value="0" />
         <div class="era-readout" id="era-readout">USGS QUAD</div>
       </div>
     </div>
@@ -744,6 +748,11 @@ uniform float uBlend;`
       console.error(err);
     });
   </script>
-  <div id="site-back"><a href="index.html">← Black Durham</a> · <a href="index.html#archive">Search</a> · <a href="map.html">Map</a> · <a href="hayti-corridor.html">Hayti &amp; Corridors</a> · <a href="institutions.html">Institution files</a> · <a href="threads.html">Threads</a> · <a href="notebook.html">Notebook</a></div>
-</body>
+
+<script>
+setTimeout(()=>{
+ const layer=document.getElementById('loading');
+ if(!layer.classList.contains('done'))layer.innerHTML='<div>The 3D view is taking longer to load.<br><a href="index.html#compare">Compare the USGS maps</a> · <a href="map.html">Open the block map</a></div>';
+},15000);
+</script></body>
 </html>
