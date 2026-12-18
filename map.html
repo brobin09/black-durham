@@ -1094,7 +1094,7 @@ function freewayPanel(){
   const b=add(intro,'button',label,'storyChoice');b.setAttribute('aria-pressed',String(k===freewayStop));b.onclick=()=>openFreeway(k);
  }
  add(panel,'h2',crest?'A neighborhood organized':'Where the freeway crossed Hayti');
- if(!crest)add(panel,'a','Explore demolition and later addresses in 3D →','dirgo').href='renewal.html';
+ add(panel,'a','Compare 1950 with modern Durham in 3D →','dirgo').href=crest?'corridor.html#crest':'corridor.html';
  const fade=add(panel,'label','1950 Sanborn map','fadeLabel');
  const val=add(fade,'span','90%');
  const slider=add(panel,'input',null,'filmFade');slider.type='range';slider.min=0;slider.max=100;slider.value=90;slider.setAttribute('aria-label','1950 map opacity');
