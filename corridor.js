@@ -21,6 +21,7 @@ function reset(){
  [,x,y]=scenes[scene];angle=0;flat=false;z=1;$('#flat').textContent='Overhead';queue()
 }
 function choose(i){
+ move=null;$('#moves').value='';
  scene=i;$('#story').innerHTML='<b>'+scenes[i][0]+'</b> · '+scenes[i][4];
  Array.from($('#tabs').children).forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
  $('#split').value=51;reset()
@@ -100,6 +101,7 @@ function combine(){
   if(u<w/2||u>W-w/2||v<65||v>H-67||placed.some(([p,q])=>Math.abs(u-p)<110&&Math.abs(v-q)<34))continue;
   placed.push([u,v]);ctx.fillStyle='#221e1be8';ctx.fillRect(u-w/2,v-12,w,23);ctx.fillStyle='white';ctx.fillText(label,u,v+4)
  }
+ showMove();
  $('.keys span').style.visibility=cut<100?'hidden':'visible';$('.keys span:last-child').style.visibility=W-cut<160?'hidden':'visible'
 }
 $('#split').oninput=combine;
@@ -107,7 +109,7 @@ $('#plus').onclick=()=>{z=Math.min(6,z*1.42);queue()};
 $('#out').onclick=()=>{z=Math.max(.42,z/1.42);queue()};
 $('#rotate').onclick=()=>{angle+=Math.PI/6;queue()};
 $('#flat').onclick=e=>{flat=!flat;e.target.textContent=flat?'3D view':'Overhead';queue()};
-$('#reset').onclick=()=>choose(scene);
+$('#reset').onclick=()=>move?follow(move):choose(scene);
 $('#overlay').onclick=e=>{trace=!trace;e.target.setAttribute('aria-pressed',trace);queue()};
 function pan(a,b){
  const c=Math.cos(angle),s=Math.sin(angle);b/=flat?1:.63;
@@ -124,4 +126,52 @@ canvas.onpointermove=e=>{
 canvas.onlostpointercapture=()=>drag=null;
 canvas.onkeydown=e=>{let v={ArrowUp:[0,50],ArrowDown:[0,-50],ArrowRight:[-50,0],ArrowLeft:[50,0]}[e.key];if(v){e.preventDefault();pan(...v)}};
 window.addEventListener('resize',queue);
-choose(({crest:5,brookstown:4,west:3,east:2})[location.hash.slice(1)]||0);
+const moves=[
+ ['hart','Deborah Hart’s family',300,930,2463,186,3420,'Urban renewal · year unknown','Hayti','Few Gardens',
+ 'Durham County’s profile of Deborah Hart, one of seven siblings, records her family’s move to Few Gardens. It does not give a year, so the move could have occurred before 1966. The circles identify Hayti and the former housing development. Neither is a home address.',
+ 'https://issuu.com/dcopio/docs/final_dco_life_fall_2025','DCo Life, vol. 2, no. 1 · Deborah Hart','https://www.opendurham.org/buildings/few-gardens','Few Gardens site'],
+ ['scarborough','Scarborough & Hargett',228,-8,-415,-590,1650,'Around 1970','522 E. Pettigrew','Dillard & S. Roxboro',
+ 'The funeral home left East Pettigrew as the block came down. The second marker shows its next building, which was later lost to the courthouse project. The demolition photographs date the clearance more closely than the move.',
+ 'https://www.opendurham.org/buildings/522-524-east-pettigrew','Pettigrew demolition photographs','https://www.opendurham.org/buildings/scarborough-and-hargett-dillard-street','Dillard Street site','scarborough-hargett-funeral'],
+ ['times','The Carolina Times',144,-210,56,1118,2250,'1979','E. Pettigrew mill building','900 block of Old Fayetteville',
+ 'After a fire, publisher Vivian Edmonds and her son Kenneth kept the newspaper going at Alex Rivera’s Mangum Street studio. By late 1979 they were publishing from Tin City. The markers follow the family business. The temporary studio is omitted because its street number is uncertain.',
+ 'https://indyweek.com/news/carolina-times-publisher-kenneth-edmonds-died/','INDY Week account','https://www.opendurham.org/buildings/durham-hosiery-mill-no-2-service-printing-company-elviras-carolina-times','Mill and Tin City history','carolina-times'],
+ ['deshazor','DeShazor’s Beauty College',132,835,-386,-1287,3400,'1980s · reported location','809 Fayetteville','108 E. Main',
+ 'Open Durham places the school downtown in the 1980s. The precise move date and any intermediate addresses remain uncertain. A later Parrish Street location is mentioned without a number.',
+ 'https://www.opendurham.org/buildings/deshazors-beauty-college-809-fayetteville-st','College history','https://www.opendurham.org/buildings/108-110-east-main-street','Main Street site','deshazor-s-emy-beauty-acad'],
+ ['families','Crest Street households',-7110,-5700,-7690,-5300,1500,'1980s · neighborhood scale','Old Crest Street community','West Fulton area',
+ 'Residents negotiated to stay together. The plan rebuilt the neighborhood around West Fulton, and a transportation study reports that 65 houses were moved. That count describes buildings. The shaded circles indicate broad areas, with no individual household assignments.',
+ 'https://yonahfreemark.com/durham/wp-content/uploads/2017/07/1990s_crestst.pdf#page=11','Relocation plan and maps','https://www.morgan.edu/Documents/ACADEMIA/CENTERS/NTC/Environmental_Sen_0405.pdf#page=18','Transportation study']
+];
+let move=null;
+function follow(m){
+ choose(m[0]==='families'?5:0);
+ move=m;
+ const [id,name,a,b,u,v,span,date,start,end,body,src,title,src2,title2,file]=m;
+ x=(a+u)/2;y=(b+v)/2;z=scenes[scene][3]/span;
+ $('#split').value=43;
+ $('#story').innerHTML=`<small>${date}</small><h3>${name}</h3><div class="path">1 · ${start} → 2 · ${end}</div><p>${body}</p><a href="${src}">${title}</a> · <a href="${src2}">${title2}</a>${file?' · <a href="institutions.html#'+file+'">Institution file</a>':''}`;
+ $('#moves').value=id;queue()
+}
+function showMove(){
+ if(!move)return;
+ const project=(a,b)=>[W/2+scale()*((a-x)*Math.cos(angle)-(b-y)*Math.sin(angle)),H/2+scale()*(flat?1:.63)*((b-y)*Math.cos(angle)+(a-x)*Math.sin(angle))];
+ const p=project(move[2],move[3]),q=project(move[4],move[5]);
+ ctx.save();
+ if(!['families','hart'].includes(move[0])){
+  ctx.beginPath();ctx.moveTo(...p);ctx.lineTo(...q);ctx.strokeStyle='#fff';ctx.lineWidth=5;ctx.stroke();ctx.strokeStyle='#772539';ctx.lineWidth=3;ctx.setLineDash([6,4]);ctx.stroke();ctx.setLineDash([])
+ }
+ for(const [i,[u,v]] of [p,q].entries()){
+  if(['families','hart'].includes(move[0])){
+   ctx.beginPath();ctx.ellipse(u,v,scale()*245,scale()*245*(flat?1:.63),0,0,2*Math.PI);
+   ctx.fillStyle=i?'#81233655':'#211d1955';ctx.fill()
+  }
+  ctx.beginPath();ctx.arc(u,v,15,0,Math.PI*2);ctx.fillStyle=i?'#772539':'#211d19';ctx.fill();
+  ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='white';ctx.textAlign='center';ctx.font='bold 16px system-ui';ctx.fillText(i+1,u,v+5)
+ }
+ ctx.restore()
+}
+for(const m of moves)$('#moves').add(new Option(m[1],m[0]));
+$('#moves').onchange=e=>{const m=moves.find(a=>a[0]===e.target.value);if(m)follow(m);else choose(scene)};
+const linked=moves.find(m=>m[0]===location.hash.slice(1));
+if(linked)follow(linked);else choose(({crest:5,brookstown:4,west:3,east:2})[location.hash.slice(1)]||0);
