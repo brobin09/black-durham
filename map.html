@@ -1378,6 +1378,7 @@ function neighborhood(){
  }
 }
 tabs['Start here'] = () => {
+ add(panel,'a','1970 census and historical maps →','dirgo').href='census.html';
  add(panel,'button','Explore photographs →','dirgo').onclick=()=>show('Photographs');
  add(panel,'button','Black business ownership →','dirgo').onclick=()=>show('Ownership');
  if(NO_RACE_MARK.has(year)){
