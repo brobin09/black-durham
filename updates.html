@@ -18,45 +18,24 @@ table{border-collapse:collapse;width:100%;background:#fffdf8;border:1px solid #d
 th{font-weight:bold;color:#625c52;background:#faf5eb}
 td,th{border-bottom:1px solid #e8e0d0;padding:10px 12px;text-align:left;vertical-align:top}
 td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
-</style><style>
-.sitebar{background:#121112;border:0}
-.sitebar nav{max-width:1260px;align-items:center;gap:0 22px;padding:0 20px;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
-.sitebar nav a,.sitebar nav a.badge{color:#faf7f1;text-decoration:none;font:600 13px Arial,sans-serif;padding:15px 0;white-space:nowrap;flex:none}
-.sitebar nav a:first-child{font:normal 22px Georgia,serif;letter-spacing:-.04em;margin-right:10px;padding:10px 0}
-.sitebar nav a:hover,.sitebar nav a[aria-current]{color:#fffaf2;border-bottom:2px solid #d98fa4}
-:focus-visible{outline:3px solid #b65c77;outline-offset:2px}
-body{--red:#78364a;--ink:#121112;--paper:#faf7f1}
-h1{letter-spacing:-.03em}
-header h1{color:#121112}
-#years button,#yrbtns button{border-color:#78364a;color:#78364a;padding:7px 10px;margin:2px;border-radius:2px}
-#years button[aria-pressed=true],#yrbtns button[aria-pressed=true]{background:#121112;color:#fff}
-@media(max-width:760px){.sitebar nav{padding:0 12px;gap:0 16px}header label{white-space:normal}header .controls{gap:6px}header:has(#yrbtns){max-height:40vh;overflow:auto;padding:10px}header h1{font-size:19px}}
-</style><link rel="stylesheet" href="exhibition.css"></head><body class="reading"><div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Durham</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map.html">Block map</a><a href="hayti-corridor.html">Street walks</a><a href="institutions.html">Institutions</a><a href="threads.html">Stories</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D terrain</a><a href="updates.html" aria-current="page">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
-<script>
-(()=>{
- const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
- function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
- btn.onclick=()=>toggle(!links.classList.contains('open'));
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
- document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
-})();
-</script>
-
-<div class="opening"><div class="open-inner"><div><div class="kicker">Behind the exhibition</div><h1>Project <i>history</i></h1><p>A torn page, a missing symbol or a misread address can change the map. See how the project handled gaps in the records and what changed in each release.</p></div><div class="folio"><strong>08</strong>Directory editions</div></div></div><main>
+</style></head><body>
+<div class="sitebar"><nav aria-label="Site"><a href="index.html">Home</a><a href="map.html">Map</a><a href="hayti-corridor.html">Hayti & Corridors</a><a href="institutions.html">Institution Files</a><a href="voices.html">Voices</a><a href="threads.html">Threads</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D</a><a href="updates.html" aria-current="page">Updates</a><a class="badge" href="https://github.com/brobin09/black-durham/issues/new" target="_blank" rel="noopener">Send a correction</a></nav></div>
+<main>
+<h1>Updates &amp; Operational Stop Log</h1>
 <p class="warn"><b>AI Draft — Unchecked by a Historian.</b> Built using Source-Centered Distant Reading. Every figure is a Provisional Pattern or Lead until checked against the original page scan by a historian. Note: 1919–20 and 1930 directories are pre-1931 U.S. public domain; post-1930 directories (1936–37, 1940, 1950) and <i>Carolina Times</i> issues require rights/renewal review before broad reuse of page images or verbatim text.</p>
 
-<div class="jump"><span>On this page</span><a href="#part1">Source checks</a><a href="#part2">Project updates</a></div><h2 id="part1">Source checks</h2>
-<div class="ledger" tabindex="0" role="region" aria-label="Source table, scroll horizontally for additional columns"><table>
-  <tr><th>Date</th><th>Volume &amp; Page</th><th>What prompted a check</th><th>What the source showed</th><th>Rule / Codebook Action</th></tr>
+<h2>Operational Stop Log</h2>
+<table>
+  <tr><th>Date</th><th>Volume &amp; Page</th><th>Triggering Anomaly</th><th>Facsimile / Audit Finding</th><th>Rule / Codebook Action</th></tr>
   <tr><td>2026-12-10</td><td>1930 Street Guide, PDF pp. 795–796 (printed pp. 821–822)</td><td>Low-text audit found 33 &amp; 25 chars; street sequence jumped from Watts to Williams.</td><td><b>[Checked Finding]</b> Rendered PNGs confirm an entire physical leaf was torn out before scanning, wiping out Weaver, Wells, West, Whitted, Wilkerson, and Willard Streets.</td><td>Skipped pp. 795–796 in parser; documented gap in 1930 map banner and Numbers panel.</td></tr>
   <tr><td>2026-12-10</td><td>1919–20 Street Guide, PDF p. 460 (Fayetteville St.)</td><td>Strict literal <code>*</code> matched only 3 of 53 colored entries on p. 460 (94% loss).</td><td><b>[Checked Finding]</b> Scan confirms 53 printed <code>*</code> marks OCR’d as <code>'</code>, <code>•</code>, or <code>*</code>.</td><td>Parser matches leading <code>[*'’•♦]</code> before occupant names for 1919–20 (53/53 recall on p. 460, 0 false positives).</td></tr>
   <tr><td>2026-12-10</td><td>1936–37 Street Guide, PDF p. 650 (Fayetteville St.)</td><td>Known Black households/firms appeared unmarked in OCR.</td><td><b>[Checked Finding]</b> Scan shows publisher omitted <code>(c)</code> on printed page for 606 Moore Cottie S © (marked in 1930) and 707 Bankers Fire Ins. Co.</td><td>Preserved printed mark faithfully; added verified Black institution list only for known civic/corporate landmarks with explicit <code>nc</code> flag.</td></tr>
   <tr><td>2026-12-10</td><td>1940 (p. 610) &amp; 1950 (p. 683) Street Guides</td><td>~4–6% of colored entries had mangled <code>(c)</code> marks in raw OCR.</td><td><b>[Checked Finding]</b> Scans confirm printed <code>(c)</code> misread as <code>(e)</code>, <code>&lt;c)</code>, <code>(c&gt;</code>, or <code>(c</code>.</td><td>Relaxed regex recovers all tested misreads with 0 false positives; 1950 expanded suburbs flagged on map.</td></tr>
   <tr><td>2026-12-10</td><td>Today’s Streets Geocoding Audit (All 5 Years)</td><td>Black homes placed at 10.5 to 29.8 percentage points lower than unmarked homes on TIGER/Line 2024 streets.</td><td><b>[Provisional Pattern]</b> Driven by renamed/erased Hayti &amp; downtown streets (Pine, Glenn, E. Proctor, Matthews, Carrington, Whitted, Willard, Mobile Av, Ramsey, Smith, Pickett).</td><td>Added 5 verified renames and 12 approximate historic traces (dashed lines on Map), lifting colored placement to 55.1%–74.2%; exact pre-1960 lot lines await georeferenced 1937 Sanborn sheets.</td></tr>
-</table></div>
+</table>
 
-<h2 id="part2">Project updates</h2>
-<div class="ledger" tabindex="0" role="region" aria-label="Source table, scroll horizontally for additional columns"><table>
+<h2>Build Updates</h2>
+<table>
   <tr><th>Date</th><th>Update</th><th>What it showed</th></tr>
   <tr><td>2026-12-10</td><td><b>Extended Black Durham through 1965 (1955, 1960 &amp; 1965 Directories) + Clean 1937–1955 <i>Carolina Times</i> Column-Aware OCR</b></td><td>Downloaded and parsed 3 new open-access Hill’s Durham directories (1955: 19,930 lines; 1960: 22,000 lines; 1965: 27,279 lines → <b>126,613 lines across 8 directories</b>). Confirmed Hill’s dropped the <code>(c)</code> race marker after 1950, documented exact street renames (Pine → S. Roxboro &amp; Walltown 3rd/4th → Onslow/Berkeley between 1955 and 1960), tracked Urban Renewal vacancies surging across Hayti by 1965, extended Institution Files to <b>760 files (599 clean)</b> across all 8 directories, and re-OCR’d 96 <i>Carolina Times</i> issues (1937–1955, 766 pages) in column order (+972 new hits → <b>4,622 total page matches</b>).</td></tr>
   <tr><td>2026-12-10</td><td><b>6 New Black-Dominant Corridors, 8 OCR Street Fixes &amp; 37-Pin 3D Map:</b> Expanded <code>hayti-corridor.html</code> to 18 streets across 6 districts, promoted 19 neighborhood anchors, expanded <code>threads.html</code> to 4 threads, and expanded <code>terrain.html</code> to 37 pins &amp; a 12-stop tour</td><td>Repaired 8 OCR street-name glitches (<code>PIKE</code>→<code>PINE</code>, <code>PETTIGREW K</code>→<code>PETTIGREW E</code>, <code>FATIMA AV</code>→<code>FAYETTEVILLE</code>, <code>DO WD</code>→<code>DOWD</code>, <code>UAXCUM S</code>→<code>MANGUM S</code>, <code>CHAPEL HILL B</code>→<code>CHAPEL HILL E</code>, <code>GLEYX</code>→<code>GLENN</code>), lifting colored home placement to <b>76.0% in 1950</b> and <b>65.8% in 1930</b>. Added Pine, E. Proctor, Glenn, S. Mangum, E. Chapel Hill (incl. Dr. Stanford L. Warren’s office at 203½), Dowd, Morehead/Kent/Cornell, 3rd/4th/W. Club, and Crest Sts. (<b>5,550 house-by-house listings</b>) and lifted Institution Files to <b>740 files (588 clean)</b> and <b>3,650 <i>Carolina Times</i> page hits</b>.</td></tr>
@@ -70,5 +49,5 @@ header h1{color:#121112}
   <tr><td>2026-12-10</td><td>Geocoded all 5 years against US Census TIGER/Line 2024 roads &amp; address ranges</td><td>Marked-colored placement ranged from 38.6% (1919–20) to 58.0% (1950), vs. 49.1% to 81.6% for unmarked homes.</td></tr>
   <tr><td>2026-12-10</td><td>Step 2 Pilot: 5 Fayetteville St. pages audited against rendered PNGs + 50-line check sheet</td><td>Verified column-aware <code>-bbox-layout</code> parsing, race-mark recovery, and homeowner <code>©</code> extraction.</td></tr>
   <tr><td>2026-12-10</td><td>Step 1 Source Report &amp; Download of 5 Hill’s Durham Directories (1919–20, 1930, 1936–37, 1940, 1950)</td><td>3,762 PDF pages audited; 1930 torn leaves caught; 64 <i>Carolina Times</i> issues overlap 1937–1950.</td></tr>
-</table></div>
-</main><div class="endnav"><a href="index.html">← Exhibition home</a><a href="https://github.com/brobin09/black-durham/issues/new">Send a correction ↗</a><a href="#">Back to top ↑</a></div></body></html>
+</table>
+</main></body></html>
