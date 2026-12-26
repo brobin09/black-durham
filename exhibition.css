@@ -125,3 +125,8 @@ a{text-underline-offset:3px}
 .opening .folio:has(#total){display:flex;align-items:center;gap:12px;margin-top:16px}
 .opening .folio #total{font-size:28px}
 }
+
+/* Keep the Living City reachable outside the menu, and avoid overcrowding the exhibition masthead. */
+.mast nav{gap:12px}.mast .living-link{margin-right:0;background:var(--wine);color:white;padding:8px 11px;font:700 13px/1.35 Arial,sans-serif;white-space:nowrap}.mast .living-link:hover,.mast .living-link:focus-visible{color:white;text-decoration:underline}.mast .navitems{gap:12px;min-width:0}.mast .navitems a{font-size:13px}
+@media(min-width:1051px) and (max-width:1500px){.mast button{display:block}.mast .navitems{display:none;position:absolute;top:100%;left:0;right:0;background:var(--linen);padding:16px 5%;border-bottom:3px solid var(--wine);grid-template-columns:repeat(3,minmax(0,1fr))}.mast .navitems.open{display:grid}.mast .navitems a{padding:10px 0}}
+@media(max-width:420px){.mast nav{gap:6px}.mast nav>a:first-child{font-size:18px}.mast .living-link{font-size:12px;padding:7px 8px}.mast button,.mast .lookup-link{font-size:12px;padding:7px 8px}}
